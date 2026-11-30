@@ -1320,7 +1320,7 @@
  ],
  "last_heartbeat": "2026-11-30",
  "last_run": {
-  "shock": "2026-11-30T17:40:20.536065+00:00",
+  "shock": "2026-11-30T17:45:28.529750+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1372,7 +1372,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-11-30T17:25:29.135536+00:00",
+  "at": "2026-11-30T17:45:28.451682+00:00",
   "raw": [
    {
     "title": "Prelim Industrial Production m/m",
@@ -1475,7 +1475,7 @@
     "country": "JPY",
     "date": "2026-11-30T18:50:00-05:00",
     "impact": "Low",
-    "forecast": "4.3%",
+    "forecast": "4.2%",
     "previous": "1.6%"
    },
    {
@@ -1855,6 +1855,14 @@
     "previous": "4.1%"
    },
    {
+    "title": "German Buba President Nagel Speaks",
+    "country": "EUR",
+    "date": "2026-12-04T09:30:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": ""
+   },
+   {
     "title": "Prelim UoM Consumer Sentiment",
     "country": "USD",
     "date": "2026-12-04T10:00:00-05:00",
@@ -1869,14 +1877,6 @@
     "impact": "Medium",
     "forecast": "",
     "previous": "4.3%"
-   },
-   {
-    "title": "German Buba President Nagel Speaks",
-    "country": "EUR",
-    "date": "2026-12-04T10:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
    }
   ]
  },
@@ -1890,16 +1890,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08714,
-   "2026-11-30T17:38:00+00:00"
+   1.08721,
+   "2026-11-30T17:44:00+00:00"
   ],
   "USD/JPY": [
-   159.73212,
-   "2026-11-30T17:38:00+00:00"
+   159.71241,
+   "2026-11-30T17:44:00+00:00"
   ],
   "EUR/JPY": [
-   173.6511769368,
-   "2026-11-30T17:38:00+00:00"
+   173.6409292761,
+   "2026-11-30T17:44:00+00:00"
   ]
  },
  "tg_offset": 585038439,
