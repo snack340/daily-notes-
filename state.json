@@ -381,15 +381,7 @@
   "JPY|BOJ Gov Ueda Speaks|2026-11-30T01:05:00+00:00|soon"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "JPY BOJ Gov Ueda Speaks",
-   "t": "2026-11-30T01:05:00+00:00",
-   "high": true,
-   "fc": "n/a",
-   "quick": true
-  }
- ],
+ "pending": [],
  "recent": [
   "BoJ: Statement by Governor UEDA concerning the Bank's Semiannual Report on Currency and Monetary Control (Committee on Financial Affairs, Senate)",
   "Fed speeches: Jefferson, Monetary Policy amid Frequent and Complex Shocks",
@@ -1183,6 +1175,35 @@
     },
     "fc": "3.0%"
    }
+  ],
+  "JPY BOJ Gov Ueda Speaks": [
+   {
+    "date": "2026-11-30 01:05",
+    "pairs": {
+     "EUR/USD": {
+      "m5": -3.5,
+      "m30": -7.1,
+      "m60": -14.4,
+      "peak": -14.4,
+      "px": 1.09053
+     },
+     "USD/JPY": {
+      "m5": -6.8,
+      "m30": -7.2,
+      "m60": -8.3,
+      "peak": -8.3,
+      "px": 159.4122
+     },
+     "EUR/JPY": {
+      "m5": -13.1,
+      "m30": -19.2,
+      "m60": -32.0,
+      "peak": -32.0,
+      "px": 173.84379
+     }
+    },
+    "fc": "n/a"
+   }
   ]
  },
  "last_shock": {
@@ -1200,20 +1221,16 @@
  ],
  "last_heartbeat": "2026-11-29",
  "last_run": {
-  "shock": "2026-11-30T02:05:22.039173+00:00",
+  "shock": "2026-11-30T02:10:18.229380+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-11-30T00:55:16.617089+00:00",
-   "critical"
-  ],
-  [
-   "2026-11-30T01:05:19.583089+00:00",
-   "critical"
-  ],
-  [
    "2026-11-30T01:15:17.345850+00:00",
+   "critical"
+  ],
+  [
+   "2026-11-30T02:10:18.047273+00:00",
    "critical"
   ]
  ],
@@ -1777,16 +1794,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09068,
-   "2026-11-30T02:04:00+00:00"
+   1.09079,
+   "2026-11-30T02:08:00+00:00"
   ],
   "USD/JPY": [
-   159.41379,
-   "2026-11-30T02:04:00+00:00"
+   159.41793,
+   "2026-11-30T02:08:00+00:00"
   ],
   "EUR/JPY": [
-   173.8694324772,
-   "2026-11-30T02:04:00+00:00"
+   173.8914838647,
+   "2026-11-30T02:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
