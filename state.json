@@ -340,7 +340,8 @@
   "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
   "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
   "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889",
-  "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf"
+  "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+  "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1223,7 +1224,7 @@
  ],
  "last_heartbeat": "2026-11-29",
  "last_run": {
-  "shock": "2026-11-30T05:50:17.128305+00:00",
+  "shock": "2026-11-30T05:55:25.083700+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1796,16 +1797,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09201,
-   "2026-11-30T05:48:00+00:00"
+   1.09194,
+   "2026-11-30T05:54:00+00:00"
   ],
   "USD/JPY": [
-   159.52076,
-   "2026-11-30T05:48:00+00:00"
+   159.50202,
+   "2026-11-30T05:54:00+00:00"
   ],
   "EUR/JPY": [
-   174.1982651276,
-   "2026-11-30T05:48:00+00:00"
+   174.16663571879997,
+   "2026-11-30T05:54:00+00:00"
   ]
  },
  "tg_offset": 585038439,
