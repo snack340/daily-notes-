@@ -349,7 +349,9 @@
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301",
   "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+  "https://www.investing.com/news/forex-news/fx-options-set-to-expire-at-new-york-cut-on-nov-30-93CH-5056282",
+  "https://www.investing.com/news/forex-news/ecbs-measured-approach-leaves-euro-under-pressure-from-dollar-strength-93CH-5056267"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1326,7 +1328,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-11-30T14:40:24.820389+00:00",
+  "at": "2026-11-30T14:55:44.721507+00:00",
   "raw": [
    {
     "title": "Prelim Industrial Production m/m",
