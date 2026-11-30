@@ -336,7 +336,8 @@
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
   "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
   "https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533",
-  "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+  "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+  "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1198,7 +1199,7 @@
  ],
  "last_heartbeat": "2026-11-29",
  "last_run": {
-  "shock": "2026-11-30T01:50:19.029685+00:00",
+  "shock": "2026-11-30T01:55:20.742602+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1775,16 +1776,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09083,
-   "2026-11-30T01:48:00+00:00"
+   1.09082,
+   "2026-11-30T01:54:00+00:00"
   ],
   "USD/JPY": [
-   159.47102,
-   "2026-11-30T01:48:00+00:00"
+   159.50875,
+   "2026-11-30T01:54:00+00:00"
   ],
   "EUR/JPY": [
-   173.95577274660002,
-   "2026-11-30T01:48:00+00:00"
+   173.99533467499998,
+   "2026-11-30T01:54:00+00:00"
   ]
  },
  "tg_offset": 585038439,
