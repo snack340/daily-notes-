@@ -335,7 +335,8 @@
   "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
   "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
-  "https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533"
+  "https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533",
+  "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -387,7 +388,6 @@
   }
  ],
  "recent": [
-  "Fed: Minutes of the Federal Open Market Committee, October 27-28, 2026",
   "BoJ: Statement by Governor UEDA concerning the Bank's Semiannual Report on Currency and Monetary Control (Committee on Financial Affairs, Senate)",
   "Fed speeches: Jefferson, Monetary Policy amid Frequent and Complex Shocks",
   "ECB: Christine Lagarde: Acting in time",
@@ -396,7 +396,8 @@
   "investingLive: USD/JPY flirts with danger again as the 160.00 mark puts Japan intervention risks back in focus",
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
-  "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies"
+  "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
+  "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1196,7 +1197,7 @@
  ],
  "last_heartbeat": "2026-11-29",
  "last_run": {
-  "shock": "2026-11-30T01:00:19.376343+00:00",
+  "shock": "2026-11-30T01:05:17.967936+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1206,6 +1207,10 @@
   ],
   [
    "2026-11-30T00:55:16.617089+00:00",
+   "critical"
+  ],
+  [
+   "2026-11-30T01:05:19.583089+00:00",
    "critical"
   ]
  ],
@@ -1246,7 +1251,8 @@
   "usd jpy flirts with danger again as the 160 00 mark puts japan intervention risks back in focus",
   "minutes of the board s discount rate meetings on october 19 and october 28 2026",
   "keynote speech by executive director kamiyama at the imf mcm oap seminar in tokyo digital money and payments transitioning toward a new paradigm",
-  "boj review developments in jgb market making business by securities companies"
+  "boj review developments in jgb market making business by securities companies",
+  "speech by governor ueda in nagoya japan s economy and monetary policy"
  ],
  "held": 0,
  "cal": {
@@ -1768,16 +1774,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09256,
-   "2026-11-30T00:58:00+00:00"
+   1.09197,
+   "2026-11-30T01:04:00+00:00"
   ],
   "USD/JPY": [
-   159.53023,
-   "2026-11-30T00:58:00+00:00"
+   159.49506,
+   "2026-11-30T01:04:00+00:00"
   ],
   "EUR/JPY": [
-   174.2963480888,
-   "2026-11-30T00:58:00+00:00"
+   174.1638206682,
+   "2026-11-30T01:04:00+00:00"
   ]
  },
  "tg_offset": 585038439,
