@@ -348,7 +348,8 @@
   "https://investinglive.com/forex/market-outlook-for-the-week-of-30th-november-4th-december/",
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301",
-  "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/"
+  "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -402,7 +403,6 @@
   }
  ],
  "recent": [
-  "BoJ: Statement by Governor UEDA concerning the Bank's Semiannual Report on Currency and Monetary Control (Committee on Financial Affairs, Senate)",
   "Fed speeches: Jefferson, Monetary Policy amid Frequent and Complex Shocks",
   "ECB: Christine Lagarde: Acting in time",
   "ECB: Philip R. Lane: Climate change and monetary policy",
@@ -411,7 +411,8 @@
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-  "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)"
+  "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+  "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1269,12 +1270,16 @@
  ],
  "last_heartbeat": "2026-11-30",
  "last_run": {
-  "shock": "2026-11-30T14:30:20.963400+00:00",
+  "shock": "2026-11-30T14:35:19.825183+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
    "2026-11-30T14:00:30.288282+00:00",
+   "normal"
+  ],
+  [
+   "2026-11-30T14:35:20.767280+00:00",
    "normal"
   ]
  ],
@@ -1316,7 +1321,8 @@
   "minutes of the board s discount rate meetings on october 19 and october 28 2026",
   "keynote speech by executive director kamiyama at the imf mcm oap seminar in tokyo digital money and payments transitioning toward a new paradigm",
   "boj review developments in jgb market making business by securities companies",
-  "speech by governor ueda in nagoya japan s economy and monetary policy"
+  "speech by governor ueda in nagoya japan s economy and monetary policy",
+  "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament"
  ],
  "held": 0,
  "cal": {
@@ -1838,16 +1844,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0887,
-   "2026-11-30T14:28:00+00:00"
+   1.08857,
+   "2026-11-30T14:33:00+00:00"
   ],
   "USD/JPY": [
-   159.58254,
-   "2026-11-30T14:28:00+00:00"
+   159.59135,
+   "2026-11-30T14:33:00+00:00"
   ],
   "EUR/JPY": [
-   173.737511298,
-   "2026-11-30T14:28:00+00:00"
+   173.72635586950003,
+   "2026-11-30T14:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
