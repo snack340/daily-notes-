@@ -1320,7 +1320,7 @@
  ],
  "last_heartbeat": "2026-11-30",
  "last_run": {
-  "shock": "2026-11-30T19:40:18.436334+00:00",
+  "shock": "2026-11-30T19:45:18.157600+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1372,8 +1372,16 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-11-30T19:30:17.576698+00:00",
+  "at": "2026-11-30T19:45:18.135777+00:00",
   "raw": [
+   {
+    "title": "Spanish Parliamentary Election",
+    "country": "EUR",
+    "date": "2026-11-29T06:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+   },
    {
     "title": "Prelim Industrial Production m/m",
     "country": "JPY",
@@ -1499,7 +1507,7 @@
     "country": "EUR",
     "date": "2026-12-01T03:45:00-05:00",
     "impact": "Low",
-    "forecast": "49.9",
+    "forecast": "50.0",
     "previous": "49.4"
    },
    {
@@ -1507,7 +1515,7 @@
     "country": "EUR",
     "date": "2026-12-01T03:50:00-05:00",
     "impact": "Low",
-    "forecast": "48.0",
+    "forecast": "47.9",
     "previous": "47.9"
    },
    {
@@ -1555,7 +1563,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "55.2",
+    "forecast": "55.0",
     "previous": "55.5"
    },
    {
@@ -1563,7 +1571,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "7.49M",
+    "forecast": "7.44M",
     "previous": "7.52M"
    },
    {
@@ -1571,7 +1579,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "0.8%",
+    "forecast": "0.7%",
     "previous": "-1.9%"
    },
    {
@@ -1587,7 +1595,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "71.1",
+    "forecast": "71.4",
     "previous": "75.2"
    },
    {
@@ -1603,7 +1611,7 @@
     "country": "USD",
     "date": "2026-12-01T10:15:00-05:00",
     "impact": "Low",
-    "forecast": "15.7M",
+    "forecast": "15.8M",
     "previous": "15.5M"
    },
    {
@@ -1627,7 +1635,7 @@
     "country": "JPY",
     "date": "2026-12-02T00:00:00-05:00",
     "impact": "Low",
-    "forecast": "34.7",
+    "forecast": "34.6",
     "previous": "35.0"
    },
    {
@@ -1643,7 +1651,7 @@
     "country": "EUR",
     "date": "2026-12-02T03:00:00-05:00",
     "impact": "Low",
-    "forecast": "-4.8K",
+    "forecast": "14.2K",
     "previous": "43.1K"
    },
    {
@@ -1699,7 +1707,7 @@
     "country": "EUR",
     "date": "2026-12-03T03:15:00-05:00",
     "impact": "Low",
-    "forecast": "56.0",
+    "forecast": "56.1",
     "previous": "57.2"
    },
    {
@@ -1707,7 +1715,7 @@
     "country": "EUR",
     "date": "2026-12-03T03:45:00-05:00",
     "impact": "Low",
-    "forecast": "51.6",
+    "forecast": "51.8",
     "previous": "52.0"
    },
    {
@@ -1747,7 +1755,7 @@
     "country": "EUR",
     "date": "2026-12-03T05:00:00-05:00",
     "impact": "Low",
-    "forecast": "1.4%",
+    "forecast": "1.5%",
     "previous": "2.5%"
    },
    {
@@ -1890,16 +1898,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08888,
-   "2026-11-30T19:38:00+00:00"
+   1.08868,
+   "2026-11-30T19:43:00+00:00"
   ],
   "USD/JPY": [
-   159.53554,
-   "2026-11-30T19:38:00+00:00"
+   159.53753,
+   "2026-11-30T19:43:00+00:00"
   ],
   "EUR/JPY": [
-   173.7150587952,
-   "2026-11-30T19:38:00+00:00"
+   173.68531816040002,
+   "2026-11-30T19:43:00+00:00"
   ]
  },
  "tg_offset": 585038439,
