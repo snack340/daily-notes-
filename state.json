@@ -347,7 +347,8 @@
   "https://www.investing.com/news/forex-news/german-bunds-eye-second-monthly-rally-as-hawkish-ecb-bets-pressure-front-end-5055141",
   "https://investinglive.com/forex/market-outlook-for-the-week-of-30th-november-4th-december/",
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301"
+  "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301",
+  "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1260,7 +1261,7 @@
  ],
  "last_heartbeat": "2026-11-30",
  "last_run": {
-  "shock": "2026-11-30T12:10:18.593982+00:00",
+  "shock": "2026-11-30T12:15:18.445263+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1829,16 +1830,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09094,
-   "2026-11-30T12:08:00+00:00"
+   1.09093,
+   "2026-11-30T12:13:00+00:00"
   ],
   "USD/JPY": [
-   159.63828,
-   "2026-11-30T12:08:00+00:00"
+   159.66655,
+   "2026-11-30T12:13:00+00:00"
   ],
   "EUR/JPY": [
-   174.1557851832,
-   "2026-11-30T12:08:00+00:00"
+   174.1850293915,
+   "2026-11-30T12:13:00+00:00"
   ]
  },
  "tg_offset": 585038439,
