@@ -359,7 +359,8 @@
   "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
   "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
   "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-  "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx"
+  "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1328,7 +1329,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T08:00:24.322891+00:00",
+  "shock": "2026-12-01T08:05:17.847317+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1906,16 +1907,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09126,
-   "2026-12-01T07:59:00+00:00"
+   1.09139,
+   "2026-12-01T08:03:00+00:00"
   ],
   "USD/JPY": [
-   159.75293,
-   "2026-12-01T07:59:00+00:00"
+   159.73498,
+   "2026-12-01T08:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.33198239179998,
-   "2026-12-01T07:59:00+00:00"
+   174.33315982220003,
+   "2026-12-01T08:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
