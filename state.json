@@ -356,7 +356,10 @@
   "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
   "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
   "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432",
-  "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf"
+  "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+  "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+  "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+  "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1325,7 +1328,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T07:05:18.728766+00:00",
+  "shock": "2026-12-01T07:10:18.676753+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1903,16 +1906,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08895,
-   "2026-12-01T07:03:00+00:00"
+   1.08925,
+   "2026-12-01T07:08:00+00:00"
   ],
   "USD/JPY": [
-   159.96912,
-   "2026-12-01T07:03:00+00:00"
+   159.95728,
+   "2026-12-01T07:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.19837322400002,
-   "2026-12-01T07:03:00+00:00"
+   174.23346724,
+   "2026-12-01T07:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
