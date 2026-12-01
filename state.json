@@ -351,7 +351,8 @@
   "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/",
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
   "https://www.investing.com/news/forex-news/fx-options-set-to-expire-at-new-york-cut-on-nov-30-93CH-5056282",
-  "https://www.investing.com/news/forex-news/ecbs-measured-approach-leaves-euro-under-pressure-from-dollar-strength-93CH-5056267"
+  "https://www.investing.com/news/forex-news/ecbs-measured-approach-leaves-euro-under-pressure-from-dollar-strength-93CH-5056267",
+  "https://investinglive.com/forex/the-yuan-s-quiet-march-higher-continues-as-pboc-sets-strongest-fixing-since-july-2022/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1320,7 +1321,7 @@
  ],
  "last_heartbeat": "2026-11-30",
  "last_run": {
-  "shock": "2026-12-01T02:00:19.119862+00:00",
+  "shock": "2026-12-01T02:05:17.080004+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1898,16 +1899,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08905,
-   "2026-12-01T01:58:00+00:00"
+   1.08916,
+   "2026-12-01T02:03:00+00:00"
   ],
   "USD/JPY": [
-   159.59981,
-   "2026-12-01T01:58:00+00:00"
+   159.63932,
+   "2026-12-01T02:03:00+00:00"
   ],
   "EUR/JPY": [
-   173.8121730805,
-   "2026-12-01T01:58:00+00:00"
+   173.87276177119998,
+   "2026-12-01T02:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
