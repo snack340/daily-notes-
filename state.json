@@ -355,7 +355,8 @@
   "https://investinglive.com/forex/the-yuan-s-quiet-march-higher-continues-as-pboc-sets-strongest-fixing-since-july-2022/",
   "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
   "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-  "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432"
+  "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432",
+  "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1324,7 +1325,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T06:55:21.816292+00:00",
+  "shock": "2026-12-01T07:00:20.186629+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1902,16 +1903,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08904,
-   "2026-12-01T06:53:00+00:00"
+   1.08927,
+   "2026-12-01T06:58:00+00:00"
   ],
   "USD/JPY": [
-   159.96179,
-   "2026-12-01T06:53:00+00:00"
+   159.94637,
+   "2026-12-01T06:58:00+00:00"
   ],
   "EUR/JPY": [
-   174.2047877816,
-   "2026-12-01T06:53:00+00:00"
+   174.2247824499,
+   "2026-12-01T06:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
