@@ -404,10 +404,25 @@
   "JPY|BOJ Gov Ueda Speaks|2026-11-30T01:05:00+00:00|soon",
   "EUR|German Prelim CPI m/m|2026-11-30T07:29:00+00:00",
   "EUR|ECB President Lagarde Speaks|2026-11-30T14:30:00+00:00",
-  "EUR|ECB President Lagarde Speaks|2026-11-30T16:30:00+00:00"
+  "EUR|ECB President Lagarde Speaks|2026-11-30T16:30:00+00:00",
+  "EUR|Core CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00",
+  "EUR|CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "EUR Core CPI Flash Estimate y/y",
+   "t": "2026-12-01T10:00:00+00:00",
+   "high": false,
+   "fc": "2.6%"
+  },
+  {
+   "title": "EUR CPI Flash Estimate y/y",
+   "t": "2026-12-01T10:00:00+00:00",
+   "high": false,
+   "fc": "3.8%"
+  }
+ ],
  "recent": [
   "Fed speeches: Jefferson, Monetary Policy amid Frequent and Complex Shocks",
   "ECB: Christine Lagarde: Acting in time",
@@ -1330,13 +1345,13 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T09:25:28.082320+00:00",
+  "shock": "2026-12-01T09:30:19.172482+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-01T06:00:20.011884+00:00",
-   "critical"
+   "2026-12-01T09:30:19.071704+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -1908,16 +1923,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.09163,
-   "2026-12-01T09:24:00+00:00"
+   1.09142,
+   "2026-12-01T09:28:00+00:00"
   ],
   "USD/JPY": [
-   159.70045,
-   "2026-12-01T09:24:00+00:00"
+   159.74146,
+   "2026-12-01T09:28:00+00:00"
   ],
   "EUR/JPY": [
-   174.3338022335,
-   "2026-12-01T09:24:00+00:00"
+   174.3450242732,
+   "2026-12-01T09:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
