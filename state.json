@@ -1468,7 +1468,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-01T15:35:18.807025+00:00",
+  "at": "2026-12-01T15:52:22.493360+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -1697,7 +1697,7 @@
    {
     "title": "RCM/TIPP Economic Optimism",
     "country": "USD",
-    "date": "2026-12-01T10:10:00-05:00",
+    "date": "2026-12-01T10:02:00-05:00",
     "impact": "Low",
     "forecast": "49.3",
     "previous": "48.5"
@@ -1787,7 +1787,7 @@
     "country": "USD",
     "date": "2026-12-02T10:30:00-05:00",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "0.3M",
     "previous": "1.1M"
    },
    {
