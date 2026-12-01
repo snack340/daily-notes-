@@ -364,7 +364,8 @@
   "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566",
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826",
   "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810",
-  "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081"
+  "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081",
+  "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1453,7 +1454,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T16:15:17.245052+00:00",
+  "shock": "2026-12-01T16:20:19.864789+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2039,16 +2040,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08654,
-   "2026-12-01T16:13:00+00:00"
+   1.08642,
+   "2026-12-01T16:18:00+00:00"
   ],
   "USD/JPY": [
-   160.31102,
-   "2026-12-01T16:13:00+00:00"
+   160.31856,
+   "2026-12-01T16:18:00+00:00"
   ],
   "EUR/JPY": [
-   174.18433567080004,
-   "2026-12-01T16:13:00+00:00"
+   174.17328995519998,
+   "2026-12-01T16:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
