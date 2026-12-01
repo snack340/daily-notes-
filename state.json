@@ -365,7 +365,8 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826",
   "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810",
   "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081",
-  "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
+  "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149",
+  "https://investinglive.com/forex/usd-jpy-climbs-above-the-autumn-high-breaks-the-double-top/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1454,7 +1455,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-01T18:15:16.978140+00:00",
+  "shock": "2026-12-01T18:20:25.631966+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1514,7 +1515,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-01T18:00:23.040613+00:00",
+  "at": "2026-12-01T18:20:25.586666+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2040,16 +2041,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08631,
-   "2026-12-01T18:13:00+00:00"
+   1.08633,
+   "2026-12-01T18:18:00+00:00"
   ],
   "USD/JPY": [
-   160.62843,
-   "2026-12-01T18:13:00+00:00"
+   160.69492,
+   "2026-12-01T18:18:00+00:00"
   ],
   "EUR/JPY": [
-   174.49226979330004,
-   "2026-12-01T18:13:00+00:00"
+   174.5677124436,
+   "2026-12-01T18:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
