@@ -425,10 +425,18 @@
   "EUR|Core CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00",
   "EUR|CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00",
   "USD|ISM Manufacturing PMI|2026-12-01T15:00:00+00:00",
-  "USD|JOLTS Job Openings|2026-12-01T15:00:00+00:00"
+  "USD|JOLTS Job Openings|2026-12-01T15:00:00+00:00",
+  "EUR|ECB President Lagarde Speaks|2026-12-02T08:40:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "EUR ECB President Lagarde Speaks",
+   "t": "2026-12-02T08:40:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "ECB: Christine Lagarde: Acting in time",
   "ECB: Philip R. Lane: Climate change and monetary policy",
@@ -1467,13 +1475,13 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T08:05:17.481540+00:00",
+  "shock": "2026-12-02T08:10:19.497233+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-02T06:00:22.320525+00:00",
-   "critical"
+   "2026-12-02T08:10:19.465747+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -1520,7 +1528,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-02T07:53:32.474720+00:00",
+  "at": "2026-12-02T08:10:19.449968+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2046,16 +2054,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08637,
-   "2026-12-02T08:03:00+00:00"
+   1.08593,
+   "2026-12-02T08:08:00+00:00"
   ],
   "USD/JPY": [
-   160.89594,
-   "2026-12-02T08:03:00+00:00"
+   160.90288,
+   "2026-12-02T08:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.7925223378,
-   "2026-12-02T08:03:00+00:00"
+   174.7292644784,
+   "2026-12-02T08:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
