@@ -378,7 +378,8 @@
   "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
   "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
   "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
-  "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx"
+  "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -438,7 +439,6 @@
   }
  ],
  "recent": [
-  "ECB: Christine Lagarde: Acting in time",
   "ECB: Philip R. Lane: Climate change and monetary policy",
   "Investing.com: Dollar index technical outlook: rally extended but overbought signals flash caution",
   "investingLive: USD/JPY flirts with danger again as the 160.00 mark puts Japan intervention risks back in focus",
@@ -447,7 +447,8 @@
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-  "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again"
+  "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
+  "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1475,12 +1476,16 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T08:40:18.774278+00:00",
+  "shock": "2026-12-02T08:45:19.853956+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
    "2026-12-02T08:10:19.465747+00:00",
+   "normal"
+  ],
+  [
+   "2026-12-02T08:45:20.664676+00:00",
    "normal"
   ]
  ],
@@ -1524,7 +1529,8 @@
   "boj review developments in jgb market making business by securities companies",
   "speech by governor ueda in nagoya japan s economy and monetary policy",
   "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament",
-  "intervention risks gather for usd jpy as dollar bulls tempt fate again"
+  "intervention risks gather for usd jpy as dollar bulls tempt fate again",
+  "christine lagarde why financial literacy matters for europe s future"
  ],
  "held": 0,
  "cal": {
@@ -2054,16 +2060,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08649,
-   "2026-12-02T08:38:00+00:00"
+   1.08631,
+   "2026-12-02T08:43:00+00:00"
   ],
   "USD/JPY": [
-   160.96923,
-   "2026-12-02T08:38:00+00:00"
+   160.98963,
+   "2026-12-02T08:43:00+00:00"
   ],
   "EUR/JPY": [
-   174.8914587027,
-   "2026-12-02T08:38:00+00:00"
+   174.88464496530003,
+   "2026-12-02T08:43:00+00:00"
   ]
  },
  "tg_offset": 585038439,
