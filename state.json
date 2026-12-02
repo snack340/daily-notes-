@@ -371,7 +371,8 @@
   "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
   "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
   "https://investinglive.com/forex/intervention-risks-gather-for-usd-jpy-as-dollar-bulls-tempt-fate-again/",
-  "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm"
+  "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1460,7 +1461,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-02T01:25:18.471154+00:00",
+  "shock": "2026-12-02T01:30:19.274865+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2039,16 +2040,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08557,
-   "2026-12-02T01:23:00+00:00"
+   1.08553,
+   "2026-12-02T01:28:00+00:00"
   ],
   "USD/JPY": [
-   160.74065,
-   "2026-12-02T01:23:00+00:00"
+   160.79235,
+   "2026-12-02T01:28:00+00:00"
   ],
   "EUR/JPY": [
-   174.4952274205,
-   "2026-12-02T01:23:00+00:00"
+   174.54491969550003,
+   "2026-12-02T01:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
