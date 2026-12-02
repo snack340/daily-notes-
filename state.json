@@ -372,7 +372,8 @@
   "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
   "https://investinglive.com/forex/intervention-risks-gather-for-usd-jpy-as-dollar-bulls-tempt-fate-again/",
   "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
-  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm"
+  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+  "https://investinglive.com/forex/japan-is-ready-to-take-decisive-action-on-forex-if-needed-finance-minister-says/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1461,7 +1462,7 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-02T02:20:17.182210+00:00",
+  "shock": "2026-12-02T02:25:17.620283+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1514,7 +1515,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-02T02:05:17.899218+00:00",
+  "at": "2026-12-02T02:25:17.599100+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2040,16 +2041,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08566,
-   "2026-12-02T02:18:00+00:00"
+   1.08558,
+   "2026-12-02T02:23:00+00:00"
   ],
   "USD/JPY": [
-   160.76663,
-   "2026-12-02T02:18:00+00:00"
+   160.77465,
+   "2026-12-02T02:23:00+00:00"
   ],
   "EUR/JPY": [
-   174.53789952580001,
-   "2026-12-02T02:18:00+00:00"
+   174.533744547,
+   "2026-12-02T02:23:00+00:00"
   ]
  },
  "tg_offset": 585038439,
