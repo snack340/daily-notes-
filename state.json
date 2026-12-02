@@ -382,7 +382,8 @@
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
   "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
+  "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
+  "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -435,7 +436,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "ECB: Philip R. Lane: Climate change and monetary policy",
   "Investing.com: Dollar index technical outlook: rally extended but overbought signals flash caution",
   "investingLive: USD/JPY flirts with danger again as the 160.00 mark puts Japan intervention risks back in focus",
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -444,7 +444,8 @@
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
-  "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future"
+  "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+  "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1499,17 +1500,13 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T12:45:18.173772+00:00",
+  "shock": "2026-12-02T12:50:17.726224+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-02T08:10:19.465747+00:00",
-   "normal"
-  ],
-  [
-   "2026-12-02T08:45:20.664676+00:00",
-   "normal"
+   "2026-12-02T12:50:18.682201+00:00",
+   "critical"
   ]
  ],
  "titles": [
@@ -1553,7 +1550,8 @@
   "speech by governor ueda in nagoya japan s economy and monetary policy",
   "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament",
   "intervention risks gather for usd jpy as dollar bulls tempt fate again",
-  "christine lagarde why financial literacy matters for europe s future"
+  "christine lagarde why financial literacy matters for europe s future",
+  "usd jpy tops 160 with no intervention citi eyes 164 trigger"
  ],
  "held": 0,
  "cal": {
@@ -2083,16 +2081,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08632,
-   "2026-12-02T12:43:00+00:00"
+   1.08615,
+   "2026-12-02T12:48:00+00:00"
   ],
   "USD/JPY": [
-   161.37548,
-   "2026-12-02T12:43:00+00:00"
+   161.35051,
+   "2026-12-02T12:48:00+00:00"
   ],
   "EUR/JPY": [
-   175.3054114336,
-   "2026-12-02T12:43:00+00:00"
+   175.25085643650002,
+   "2026-12-02T12:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
