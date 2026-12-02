@@ -385,7 +385,8 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
   "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
   "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1502,7 +1503,7 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T16:00:21.200615+00:00",
+  "shock": "2026-12-02T16:05:19.400941+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2084,16 +2085,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08562,
-   "2026-12-02T15:58:00+00:00"
+   1.08537,
+   "2026-12-02T16:03:00+00:00"
   ],
   "USD/JPY": [
-   160.83158,
-   "2026-12-02T15:58:00+00:00"
+   160.84931,
+   "2026-12-02T16:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.6019798796,
-   "2026-12-02T15:58:00+00:00"
+   174.5810155947,
+   "2026-12-02T16:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
