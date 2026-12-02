@@ -384,7 +384,8 @@
   "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456",
   "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
   "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
-  "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679"
+  "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679",
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -437,7 +438,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Investing.com: Dollar index technical outlook: rally extended but overbought signals flash caution",
   "investingLive: USD/JPY flirts with danger again as the 160.00 mark puts Japan intervention risks back in focus",
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
@@ -446,7 +446,8 @@
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
-  "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger"
+  "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
+  "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1501,13 +1502,13 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T15:00:24.134872+00:00",
+  "shock": "2026-12-02T15:05:22.272029+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-02T12:50:18.682201+00:00",
-   "critical"
+   "2026-12-02T15:05:23.202084+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -1552,11 +1553,12 @@
   "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament",
   "intervention risks gather for usd jpy as dollar bulls tempt fate again",
   "christine lagarde why financial literacy matters for europe s future",
-  "usd jpy tops 160 with no intervention citi eyes 164 trigger"
+  "usd jpy tops 160 with no intervention citi eyes 164 trigger",
+  "philip r lane the euro yield curve 2026 versus 2019"
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-02T14:50:18.541376+00:00",
+  "at": "2026-12-02T15:05:22.265726+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2082,16 +2084,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08522,
-   "2026-12-02T14:58:00+00:00"
+   1.08581,
+   "2026-12-02T15:04:00+00:00"
   ],
   "USD/JPY": [
-   160.9575,
-   "2026-12-02T14:58:00+00:00"
+   160.97164,
+   "2026-12-02T15:04:00+00:00"
   ],
   "EUR/JPY": [
-   174.67429815000003,
-   "2026-12-02T14:58:00+00:00"
+   174.7846164284,
+   "2026-12-02T15:04:00+00:00"
   ]
  },
  "tg_offset": 585038439,
