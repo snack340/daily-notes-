@@ -369,7 +369,8 @@
   "https://investinglive.com/forex/usd-jpy-climbs-above-the-autumn-high-breaks-the-double-top/",
   "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
   "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
-  "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf"
+  "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+  "https://investinglive.com/forex/intervention-risks-gather-for-usd-jpy-as-dollar-bulls-tempt-fate-again/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -421,7 +422,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Fed speeches: Jefferson, Monetary Policy amid Frequent and Complex Shocks",
   "ECB: Christine Lagarde: Acting in time",
   "ECB: Philip R. Lane: Climate change and monetary policy",
   "Investing.com: Dollar index technical outlook: rally extended but overbought signals flash caution",
@@ -430,7 +430,8 @@
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-  "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament"
+  "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+  "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1458,20 +1459,12 @@
  ],
  "last_heartbeat": "2026-12-01",
  "last_run": {
-  "shock": "2026-12-02T00:10:19.535753+00:00",
+  "shock": "2026-12-02T00:15:16.928612+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-01T14:30:20.143284+00:00",
-   "normal"
-  ],
-  [
-   "2026-12-01T15:05:19.212752+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-01T15:10:19.018652+00:00",
+   "2026-12-02T00:15:18.604883+00:00",
    "critical"
   ]
  ],
@@ -1514,11 +1507,12 @@
   "keynote speech by executive director kamiyama at the imf mcm oap seminar in tokyo digital money and payments transitioning toward a new paradigm",
   "boj review developments in jgb market making business by securities companies",
   "speech by governor ueda in nagoya japan s economy and monetary policy",
-  "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament"
+  "christine lagarde hearing of the committee on economic and monetary affairs of the european parliament",
+  "intervention risks gather for usd jpy as dollar bulls tempt fate again"
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-01T23:55:24.768786+00:00",
+  "at": "2026-12-02T00:15:16.923525+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2044,16 +2038,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0858,
-   "2026-12-02T00:08:00+00:00"
+   1.08579,
+   "2026-12-02T00:13:00+00:00"
   ],
   "USD/JPY": [
-   160.74917,
-   "2026-12-02T00:08:00+00:00"
+   160.74068,
+   "2026-12-02T00:13:00+00:00"
   ],
   "EUR/JPY": [
-   174.54144878600002,
-   "2026-12-02T00:08:00+00:00"
+   174.5306229372,
+   "2026-12-02T00:13:00+00:00"
   ]
  },
  "tg_offset": 585038439,
