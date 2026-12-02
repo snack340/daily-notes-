@@ -376,7 +376,9 @@
   "https://investinglive.com/forex/japan-is-ready-to-take-decisive-action-on-forex-if-needed-finance-minister-says/",
   "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
   "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
-  "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx"
+  "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+  "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+  "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1465,7 +1467,7 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T08:00:19.951952+00:00",
+  "shock": "2026-12-02T08:05:17.481540+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2044,16 +2046,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0863,
-   "2026-12-02T07:58:00+00:00"
+   1.08637,
+   "2026-12-02T08:03:00+00:00"
   ],
   "USD/JPY": [
-   160.85508,
-   "2026-12-02T07:58:00+00:00"
+   160.89594,
+   "2026-12-02T08:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.736873404,
-   "2026-12-02T07:58:00+00:00"
+   174.7925223378,
+   "2026-12-02T08:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
