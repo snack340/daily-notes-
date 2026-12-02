@@ -380,7 +380,8 @@
   "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
   "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+  "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1477,7 +1478,7 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-02T09:25:18.372371+00:00",
+  "shock": "2026-12-02T09:30:26.970017+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1535,7 +1536,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-02T09:10:19.794533+00:00",
+  "at": "2026-12-02T09:30:26.874884+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2061,16 +2062,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08631,
-   "2026-12-02T09:23:00+00:00"
+   1.08605,
+   "2026-12-02T09:28:00+00:00"
   ],
   "USD/JPY": [
-   161.17935,
-   "2026-12-02T09:23:00+00:00"
+   161.19873,
+   "2026-12-02T09:28:00+00:00"
   ],
   "EUR/JPY": [
-   175.09073969850002,
-   "2026-12-02T09:23:00+00:00"
+   175.0698807165,
+   "2026-12-02T09:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
