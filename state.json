@@ -392,7 +392,8 @@
   "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
   "https://investinglive.com/forex/how-much-trouble-could-french-election-risks-spell-for-the-euro-in-2027/",
   "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
-  "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7052-strongest-since-july-2022/"
+  "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7052-strongest-since-july-2022/",
+  "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -445,7 +446,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "investingLive: USD/JPY flirts with danger again as the 160.00 mark puts Japan intervention risks back in focus",
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
@@ -454,7 +454,8 @@
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
-  "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019"
+  "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
+  "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1509,13 +1510,13 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-03T04:55:17.005056+00:00",
+  "shock": "2026-12-03T05:00:18.807250+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-02T15:05:23.202084+00:00",
-   "normal"
+   "2026-12-03T05:00:20.411436+00:00",
+   "critical"
   ]
  ],
  "titles": [
@@ -1561,11 +1562,12 @@
   "intervention risks gather for usd jpy as dollar bulls tempt fate again",
   "christine lagarde why financial literacy matters for europe s future",
   "usd jpy tops 160 with no intervention citi eyes 164 trigger",
-  "philip r lane the euro yield curve 2026 versus 2019"
+  "philip r lane the euro yield curve 2026 versus 2019",
+  "dollar hits 20 mth high on rate hike bets yen on intervention watch"
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-03T04:40:18.129221+00:00",
+  "at": "2026-12-03T05:00:18.801269+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2091,16 +2093,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0814,
-   "2026-12-03T04:53:00+00:00"
+   1.08161,
+   "2026-12-03T04:58:00+00:00"
   ],
   "USD/JPY": [
-   160.87766,
-   "2026-12-03T04:53:00+00:00"
+   160.87599,
+   "2026-12-03T04:58:00+00:00"
   ],
   "EUR/JPY": [
-   173.973101524,
-   "2026-12-03T04:53:00+00:00"
+   174.0050795439,
+   "2026-12-03T04:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
