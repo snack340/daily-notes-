@@ -448,14 +448,7 @@
   "USD|ISM Services PMI|2026-12-03T15:00:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD ISM Services PMI",
-   "t": "2026-12-03T15:00:00+00:00",
-   "high": false,
-   "fc": "54.6"
-  }
- ],
+ "pending": [],
  "recent": [
   "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
@@ -1531,6 +1524,35 @@
     },
     "fc": "7.44M"
    }
+  ],
+  "USD ISM Services PMI": [
+   {
+    "date": "2026-12-03 15:00",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 6.6,
+      "m30": 8.0,
+      "m60": 14.7,
+      "peak": 15.4,
+      "px": 1.08252
+     },
+     "USD/JPY": {
+      "m5": -7.3,
+      "m30": 4.7,
+      "m60": 5.4,
+      "peak": -10.4,
+      "px": 160.7069
+     },
+     "EUR/JPY": {
+      "m5": 2.7,
+      "m30": 17.9,
+      "m60": 29.5,
+      "peak": 29.5,
+      "px": 173.96843
+     }
+    },
+    "fc": "54.6"
+   }
   ]
  },
  "last_shock": {
@@ -1548,7 +1570,7 @@
  ],
  "last_heartbeat": "2026-12-03",
  "last_run": {
-  "shock": "2026-12-03T16:00:21.848794+00:00",
+  "shock": "2026-12-03T16:05:30.232725+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2123,16 +2145,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08221,
-   "2026-12-03T15:58:00+00:00"
+   1.08278,
+   "2026-12-03T16:04:00+00:00"
   ],
   "USD/JPY": [
-   160.68353,
-   "2026-12-03T15:58:00+00:00"
+   160.74021,
+   "2026-12-03T16:04:00+00:00"
   ],
   "EUR/JPY": [
-   173.89332300129996,
-   "2026-12-03T15:58:00+00:00"
+   174.0462845838,
+   "2026-12-03T16:04:00+00:00"
   ]
  },
  "tg_offset": 585038439,
