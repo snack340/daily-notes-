@@ -390,7 +390,8 @@
   "https://investinglive.com/forex/usd-jpy-falls-on-report-that-finance-minister-will-meet-with-bessent/",
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
   "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
-  "https://investinglive.com/forex/how-much-trouble-could-french-election-risks-spell-for-the-euro-in-2027/"
+  "https://investinglive.com/forex/how-much-trouble-could-french-election-risks-spell-for-the-euro-in-2027/",
+  "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1507,7 +1508,7 @@
  ],
  "last_heartbeat": "2026-12-02",
  "last_run": {
-  "shock": "2026-12-03T01:35:21.047092+00:00",
+  "shock": "2026-12-03T01:40:21.603952+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2089,16 +2090,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.083,
-   "2026-12-03T01:33:00+00:00"
+   1.08289,
+   "2026-12-03T01:38:00+00:00"
   ],
   "USD/JPY": [
-   160.87368,
-   "2026-12-03T01:33:00+00:00"
+   160.8915,
+   "2026-12-03T01:38:00+00:00"
   ],
   "EUR/JPY": [
-   174.22619544,
-   "2026-12-03T01:33:00+00:00"
+   174.227796435,
+   "2026-12-03T01:38:00+00:00"
   ]
  },
  "tg_offset": 585038439,
