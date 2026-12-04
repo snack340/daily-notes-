@@ -467,20 +467,7 @@
   "USD|Prelim UoM Inflation Expectations|2026-12-04T15:00:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD Prelim UoM Consumer Sentiment",
-   "t": "2026-12-04T15:00:00+00:00",
-   "high": false,
-   "fc": "53.4"
-  },
-  {
-   "title": "USD Prelim UoM Inflation Expectations",
-   "t": "2026-12-04T15:00:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
@@ -1672,6 +1659,64 @@
     },
     "fc": "4.1%"
    }
+  ],
+  "USD Prelim UoM Consumer Sentiment": [
+   {
+    "date": "2026-12-04 15:00",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 1.0,
+      "m30": -2.7,
+      "m60": 8.2,
+      "peak": 8.2,
+      "px": 1.08428
+     },
+     "USD/JPY": {
+      "m5": -9.1,
+      "m30": -3.3,
+      "m60": -6.9,
+      "peak": -11.7,
+      "px": 160.51304
+     },
+     "EUR/JPY": {
+      "m5": -8.3,
+      "m30": -8.0,
+      "m60": 5.7,
+      "peak": -15.9,
+      "px": 174.04108
+     }
+    },
+    "fc": "53.4"
+   }
+  ],
+  "USD Prelim UoM Inflation Expectations": [
+   {
+    "date": "2026-12-04 15:00",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 1.0,
+      "m30": -2.7,
+      "m60": 8.2,
+      "peak": 8.2,
+      "px": 1.08428
+     },
+     "USD/JPY": {
+      "m5": -9.1,
+      "m30": -3.3,
+      "m60": -6.9,
+      "peak": -11.7,
+      "px": 160.51304
+     },
+     "EUR/JPY": {
+      "m5": -8.3,
+      "m30": -8.0,
+      "m60": 5.7,
+      "peak": -15.9,
+      "px": 174.04108
+     }
+    },
+    "fc": "n/a"
+   }
   ]
  },
  "last_shock": {
@@ -1689,7 +1734,7 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T16:00:23.502568+00:00",
+  "shock": "2026-12-04T16:05:16.984155+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2273,16 +2318,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08411,
-   "2026-12-04T15:59:00+00:00"
+   1.08441,
+   "2026-12-04T16:03:00+00:00"
   ],
   "USD/JPY": [
-   160.55415,
-   "2026-12-04T15:59:00+00:00"
+   160.53943,
+   "2026-12-04T16:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.05835955649997,
-   "2026-12-04T15:59:00+00:00"
+   174.09056328630004,
+   "2026-12-04T16:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
