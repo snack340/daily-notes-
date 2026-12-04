@@ -401,7 +401,8 @@
   "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
   "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
   "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+  "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1576,7 +1577,7 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T09:15:17.268364+00:00",
+  "shock": "2026-12-04T09:20:17.250330+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2156,16 +2157,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08074,
-   "2026-12-04T09:13:00+00:00"
+   1.08063,
+   "2026-12-04T09:18:00+00:00"
   ],
   "USD/JPY": [
-   161.05214,
-   "2026-12-04T09:13:00+00:00"
+   161.04127,
+   "2026-12-04T09:18:00+00:00"
   ],
   "EUR/JPY": [
-   174.05548978360002,
-   "2026-12-04T09:13:00+00:00"
+   174.0260276001,
+   "2026-12-04T09:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
