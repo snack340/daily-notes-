@@ -398,7 +398,8 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759",
   "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
   "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
-  "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151"
+  "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+  "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -453,7 +454,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
@@ -462,7 +462,8 @@
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
-  "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch"
+  "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+  "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1573,13 +1574,17 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T06:55:16.097020+00:00",
+  "shock": "2026-12-04T07:00:20.566587+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
    "2026-12-04T06:00:24.654671+00:00",
    "critical"
+  ],
+  [
+   "2026-12-04T07:00:21.492595+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -1626,11 +1631,12 @@
   "christine lagarde why financial literacy matters for europe s future",
   "usd jpy tops 160 with no intervention citi eyes 164 trigger",
   "philip r lane the euro yield curve 2026 versus 2019",
-  "dollar hits 20 mth high on rate hike bets yen on intervention watch"
+  "dollar hits 20 mth high on rate hike bets yen on intervention watch",
+  "research paper households inflation expectations formation the role of perceived inflation and inflation experience"
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-04T06:40:17.056813+00:00",
+  "at": "2026-12-04T07:00:20.559630+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2148,16 +2154,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0809,
-   "2026-12-04T06:53:00+00:00"
+   1.08066,
+   "2026-12-04T06:58:00+00:00"
   ],
   "USD/JPY": [
-   160.83231,
-   "2026-12-04T06:53:00+00:00"
+   160.83573,
+   "2026-12-04T06:58:00+00:00"
   ],
   "EUR/JPY": [
-   173.843643879,
-   "2026-12-04T06:53:00+00:00"
+   173.80873998180002,
+   "2026-12-04T06:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
