@@ -405,7 +405,8 @@
   "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
   "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-  "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260"
+  "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
+  "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1605,7 +1606,7 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T13:25:19.496957+00:00",
+  "shock": "2026-12-04T13:30:18.036543+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2185,16 +2186,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08041,
-   "2026-12-04T13:23:00+00:00"
+   1.08062,
+   "2026-12-04T13:28:00+00:00"
   ],
   "USD/JPY": [
-   161.03946,
-   "2026-12-04T13:23:00+00:00"
+   161.06097,
+   "2026-12-04T13:28:00+00:00"
   ],
   "EUR/JPY": [
-   173.9886429786,
-   "2026-12-04T13:23:00+00:00"
+   174.04570540139997,
+   "2026-12-04T13:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
