@@ -397,7 +397,8 @@
   "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
   "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759",
   "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
-  "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/"
+  "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
+  "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1572,7 +1573,7 @@
  ],
  "last_heartbeat": "2026-12-03",
  "last_run": {
-  "shock": "2026-12-04T05:25:20.238378+00:00",
+  "shock": "2026-12-04T05:30:28.062614+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2147,16 +2148,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08121,
-   "2026-12-04T05:23:00+00:00"
+   1.08116,
+   "2026-12-04T05:29:00+00:00"
   ],
   "USD/JPY": [
-   160.77892,
-   "2026-12-04T05:23:00+00:00"
+   160.7753,
+   "2026-12-04T05:29:00+00:00"
   ],
   "EUR/JPY": [
-   173.8357760932,
-   "2026-12-04T05:23:00+00:00"
+   173.82382334799996,
+   "2026-12-04T05:29:00+00:00"
   ]
  },
  "tg_offset": 585038439,
