@@ -462,7 +462,9 @@
   "USD|Unemployment Rate|2026-12-04T13:30:00+00:00",
   "USD|Average Hourly Earnings m/m|2026-12-04T13:30:00+00:00|soon",
   "USD|Non-Farm Employment Change|2026-12-04T13:30:00+00:00|soon",
-  "USD|Unemployment Rate|2026-12-04T13:30:00+00:00|soon"
+  "USD|Unemployment Rate|2026-12-04T13:30:00+00:00|soon",
+  "USD|Prelim UoM Consumer Sentiment|2026-12-04T15:00:00+00:00",
+  "USD|Prelim UoM Inflation Expectations|2026-12-04T15:00:00+00:00"
  ],
  "alerted": [],
  "pending": [
@@ -486,6 +488,18 @@
    "high": true,
    "fc": "4.1%",
    "quick": true
+  },
+  {
+   "title": "USD Prelim UoM Consumer Sentiment",
+   "t": "2026-12-04T15:00:00+00:00",
+   "high": false,
+   "fc": "53.4"
+  },
+  {
+   "title": "USD Prelim UoM Inflation Expectations",
+   "t": "2026-12-04T15:00:00+00:00",
+   "high": false,
+   "fc": "n/a"
   }
  ],
  "recent": [
@@ -1609,14 +1623,10 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T14:25:17.211977+00:00",
+  "shock": "2026-12-04T14:30:21.674532+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
-  [
-   "2026-12-04T13:20:17.845186+00:00",
-   "critical"
-  ],
   [
    "2026-12-04T13:35:18.617148+00:00",
    "critical"
@@ -1624,6 +1634,10 @@
   [
    "2026-12-04T13:40:19.517127+00:00",
    "critical"
+  ],
+  [
+   "2026-12-04T14:30:21.507003+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -2193,16 +2207,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08222,
-   "2026-12-04T14:23:00+00:00"
+   1.08196,
+   "2026-12-04T14:28:00+00:00"
   ],
   "USD/JPY": [
-   160.68131,
-   "2026-12-04T14:23:00+00:00"
+   160.73397,
+   "2026-12-04T14:28:00+00:00"
   ],
   "EUR/JPY": [
-   173.8925273082,
-   "2026-12-04T14:23:00+00:00"
+   173.9077261812,
+   "2026-12-04T14:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
