@@ -453,10 +453,32 @@
   "USD|JOLTS Job Openings|2026-12-01T15:00:00+00:00",
   "EUR|ECB President Lagarde Speaks|2026-12-02T08:40:00+00:00",
   "EUR|ECB President Lagarde Speaks|2026-12-03T09:00:00+00:00",
-  "USD|ISM Services PMI|2026-12-03T15:00:00+00:00"
+  "USD|ISM Services PMI|2026-12-03T15:00:00+00:00",
+  "USD|Average Hourly Earnings m/m|2026-12-04T13:30:00+00:00",
+  "USD|Non-Farm Employment Change|2026-12-04T13:30:00+00:00",
+  "USD|Unemployment Rate|2026-12-04T13:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD Average Hourly Earnings m/m",
+   "t": "2026-12-04T13:30:00+00:00",
+   "high": true,
+   "fc": "0.3%"
+  },
+  {
+   "title": "USD Non-Farm Employment Change",
+   "t": "2026-12-04T13:30:00+00:00",
+   "high": true,
+   "fc": "92K"
+  },
+  {
+   "title": "USD Unemployment Rate",
+   "t": "2026-12-04T13:30:00+00:00",
+   "high": true,
+   "fc": "4.1%"
+  }
+ ],
  "recent": [
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
@@ -1578,17 +1600,13 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T12:25:18.068400+00:00",
+  "shock": "2026-12-04T12:30:19.265614+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-04T06:00:24.654671+00:00",
+   "2026-12-04T12:30:19.149667+00:00",
    "critical"
-  ],
-  [
-   "2026-12-04T07:00:21.492595+00:00",
-   "normal"
   ]
  ],
  "titles": [
@@ -2158,16 +2176,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08025,
-   "2026-12-04T12:23:00+00:00"
+   1.08031,
+   "2026-12-04T12:28:00+00:00"
   ],
   "USD/JPY": [
-   161.05012,
-   "2026-12-04T12:23:00+00:00"
+   161.02966,
+   "2026-12-04T12:28:00+00:00"
   ],
   "EUR/JPY": [
-   173.97439212999998,
-   "2026-12-04T12:23:00+00:00"
+   173.9619519946,
+   "2026-12-04T12:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
