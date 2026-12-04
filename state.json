@@ -399,7 +399,8 @@
   "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
   "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
   "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-  "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm"
+  "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+  "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1574,7 +1575,7 @@
  ],
  "last_heartbeat": "2026-12-04",
  "last_run": {
-  "shock": "2026-12-04T08:05:19.392282+00:00",
+  "shock": "2026-12-04T08:10:19.745241+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2154,16 +2155,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08051,
-   "2026-12-04T08:03:00+00:00"
+   1.08036,
+   "2026-12-04T08:08:00+00:00"
   ],
   "USD/JPY": [
-   160.96824,
-   "2026-12-04T08:03:00+00:00"
+   160.99351,
+   "2026-12-04T08:08:00+00:00"
   ],
   "EUR/JPY": [
-   173.92779300240002,
-   "2026-12-04T08:03:00+00:00"
+   173.93094846359998,
+   "2026-12-04T08:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
