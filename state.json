@@ -1801,7 +1801,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-05T05:00:18.905401+00:00",
+  "at": "2026-12-05T05:15:21.795570+00:00",
   "raw": [
    {
     "title": "Spanish Parliamentary Election",
@@ -2315,7 +2315,7 @@
   "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
-  "commands": 0
+  "commands": 1
  },
  "px": {
   "EUR/USD": [
