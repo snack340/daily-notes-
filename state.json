@@ -419,7 +419,8 @@
   "https://investinglive.com/forex/market-outlook-for-the-week-of-7th-11th-december/",
   "https://www.investing.com/news/forex-news/german-yields-largely-steady-ahead-of-central-bank-gauntlet-5070266",
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
-  "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/"
+  "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/",
+  "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1778,7 +1779,7 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T15:25:16.746972+00:00",
+  "shock": "2026-12-07T15:30:21.634333+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1840,7 +1841,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-07T15:10:22.109698+00:00",
+  "at": "2026-12-07T15:30:21.634136+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2326,16 +2327,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08608,
-   "2026-12-07T15:23:00+00:00"
+   1.08645,
+   "2026-12-07T15:28:00+00:00"
   ],
   "USD/JPY": [
-   160.40563,
-   "2026-12-07T15:23:00+00:00"
+   160.38768,
+   "2026-12-07T15:28:00+00:00"
   ],
   "EUR/JPY": [
-   174.2133466304,
-   "2026-12-07T15:23:00+00:00"
+   174.25319493599997,
+   "2026-12-07T15:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
