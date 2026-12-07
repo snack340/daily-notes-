@@ -418,7 +418,8 @@
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
   "https://investinglive.com/forex/market-outlook-for-the-week-of-7th-11th-december/",
   "https://www.investing.com/news/forex-news/german-yields-largely-steady-ahead-of-central-bank-gauntlet-5070266",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310"
+  "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
+  "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1754,7 +1755,7 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T13:00:27.608497+00:00",
+  "shock": "2026-12-07T13:05:18.056562+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2294,20 +2295,20 @@
   "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
-  "commands": 1
+  "commands": 2
  },
  "px": {
   "EUR/USD": [
-   1.0864,
-   "2026-12-07T12:59:00+00:00"
+   1.08601,
+   "2026-12-07T13:03:00+00:00"
   ],
   "USD/JPY": [
-   160.45341,
-   "2026-12-07T12:59:00+00:00"
+   160.44832,
+   "2026-12-07T13:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.316584624,
-   "2026-12-07T12:59:00+00:00"
+   174.24848000319997,
+   "2026-12-07T13:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
