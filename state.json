@@ -415,7 +415,8 @@
   "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
   "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
   "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
-  "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+  "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
+  "https://investinglive.com/forex/market-outlook-for-the-week-of-7th-11th-december/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1743,7 +1744,7 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T10:00:20.231205+00:00",
+  "shock": "2026-12-07T10:05:19.705049+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2287,16 +2288,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0849,
-   "2026-12-07T09:58:00+00:00"
+   1.08538,
+   "2026-12-07T10:03:00+00:00"
   ],
   "USD/JPY": [
-   160.50091,
-   "2026-12-07T09:58:00+00:00"
+   160.4458,
+   "2026-12-07T10:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.127437259,
-   "2026-12-07T09:58:00+00:00"
+   174.144662404,
+   "2026-12-07T10:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
