@@ -482,15 +482,7 @@
   "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07T13:30:00+00:00|soon"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "EUR ECB President-Designate Hernandez de Cos Speaks",
-   "t": "2026-12-07T13:30:00+00:00",
-   "high": true,
-   "fc": "n/a",
-   "quick": true
-  }
- ],
+ "pending": [],
  "recent": [
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
@@ -1740,6 +1732,35 @@
     },
     "fc": "n/a"
    }
+  ],
+  "EUR ECB President-Designate Hernandez de Cos Speaks": [
+   {
+    "date": "2026-12-07 13:30",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 2.8,
+      "m30": 1.1,
+      "m60": -5.1,
+      "peak": 6.5,
+      "px": 1.08627
+     },
+     "USD/JPY": {
+      "m5": -5.0,
+      "m30": -0.1,
+      "m60": -4.2,
+      "peak": -7.6,
+      "px": 160.38455
+     },
+     "EUR/JPY": {
+      "m5": -0.9,
+      "m30": 1.6,
+      "m60": -12.7,
+      "peak": -12.7,
+      "px": 174.22093
+     }
+    },
+    "fc": "n/a"
+   }
   ]
  },
  "last_shock": {
@@ -1757,16 +1778,16 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T14:30:18.729752+00:00",
+  "shock": "2026-12-07T14:35:20.562487+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-07T13:20:17.165697+00:00",
+   "2026-12-07T13:40:18.527112+00:00",
    "critical"
   ],
   [
-   "2026-12-07T13:40:18.527112+00:00",
+   "2026-12-07T14:35:20.392870+00:00",
    "critical"
   ]
  ],
@@ -1819,7 +1840,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-07T14:15:20.142336+00:00",
+  "at": "2026-12-07T14:35:20.061414+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2305,16 +2326,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08633,
-   "2026-12-07T14:28:00+00:00"
+   1.08672,
+   "2026-12-07T14:33:00+00:00"
   ],
   "USD/JPY": [
-   160.42508,
-   "2026-12-07T14:28:00+00:00"
+   160.31345,
+   "2026-12-07T14:33:00+00:00"
   ],
   "EUR/JPY": [
-   174.2745771564,
-   "2026-12-07T14:28:00+00:00"
+   174.21583238399998,
+   "2026-12-07T14:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
