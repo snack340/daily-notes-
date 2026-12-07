@@ -476,10 +476,18 @@
   "USD|Non-Farm Employment Change|2026-12-04T13:30:00+00:00|soon",
   "USD|Unemployment Rate|2026-12-04T13:30:00+00:00|soon",
   "USD|Prelim UoM Consumer Sentiment|2026-12-04T15:00:00+00:00",
-  "USD|Prelim UoM Inflation Expectations|2026-12-04T15:00:00+00:00"
+  "USD|Prelim UoM Inflation Expectations|2026-12-04T15:00:00+00:00",
+  "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07T13:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "EUR ECB President-Designate Hernandez de Cos Speaks",
+   "t": "2026-12-07T13:30:00+00:00",
+   "high": true,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "BoJ: Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
@@ -1746,12 +1754,12 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T12:25:17.781041+00:00",
+  "shock": "2026-12-07T12:30:20.819876+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
   [
-   "2026-12-07T06:00:20.075579+00:00",
+   "2026-12-07T12:30:20.660156+00:00",
    "critical"
   ]
  ],
@@ -2290,16 +2298,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08689,
-   "2026-12-07T12:23:00+00:00"
+   1.08713,
+   "2026-12-07T12:28:00+00:00"
   ],
   "USD/JPY": [
-   160.37602,
-   "2026-12-07T12:23:00+00:00"
+   160.37187,
+   "2026-12-07T12:28:00+00:00"
   ],
   "EUR/JPY": [
-   174.3110923778,
-   "2026-12-07T12:23:00+00:00"
+   174.3450710331,
+   "2026-12-07T12:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
