@@ -420,7 +420,8 @@
   "https://www.investing.com/news/forex-news/german-yields-largely-steady-ahead-of-central-bank-gauntlet-5070266",
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
   "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/",
-  "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381"
+  "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381",
+  "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1779,7 +1780,7 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-07T19:10:22.220192+00:00",
+  "shock": "2026-12-07T19:34:27.424218+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1841,7 +1842,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-07T19:00:20.366563+00:00",
+  "at": "2026-12-07T19:34:27.424057+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2319,16 +2320,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08724,
-   "2026-12-07T19:08:00+00:00"
+   1.0869,
+   "2026-12-07T19:33:00+00:00"
   ],
   "USD/JPY": [
-   160.39376,
-   "2026-12-07T19:08:00+00:00"
+   160.33975,
+   "2026-12-07T19:33:00+00:00"
   ],
   "EUR/JPY": [
-   174.38651162239998,
-   "2026-12-07T19:08:00+00:00"
+   174.273274275,
+   "2026-12-07T19:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
