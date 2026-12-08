@@ -497,14 +497,7 @@
   "USD|10-y Bond Auction|2026-12-08T18:01:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD 10-y Bond Auction",
-   "t": "2026-12-08T18:01:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
@@ -1783,6 +1776,35 @@
     },
     "fc": "n/a"
    }
+  ],
+  "USD 10-y Bond Auction": [
+   {
+    "date": "2026-12-08 18:01",
+    "pairs": {
+     "EUR/USD": {
+      "m5": -2.1,
+      "m30": -8.4,
+      "m60": -6.2,
+      "peak": -8.6,
+      "px": 1.08631
+     },
+     "USD/JPY": {
+      "m5": 1.2,
+      "m30": 3.4,
+      "m60": 5.4,
+      "peak": 5.4,
+      "px": 160.78077
+     },
+     "EUR/JPY": {
+      "m5": -2.1,
+      "m30": -9.8,
+      "m60": -4.1,
+      "peak": -9.8,
+      "px": 174.65776
+     }
+    },
+    "fc": "n/a"
+   }
   ]
  },
  "last_shock": {
@@ -1800,7 +1822,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-08T19:05:18.314639+00:00",
+  "shock": "2026-12-08T19:10:28.040056+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2345,16 +2367,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08636,
-   "2026-12-08T19:03:00+00:00"
+   1.08631,
+   "2026-12-08T19:09:00+00:00"
   ],
   "USD/JPY": [
-   160.78477,
-   "2026-12-08T19:03:00+00:00"
+   160.78726,
+   "2026-12-08T19:09:00+00:00"
   ],
   "EUR/JPY": [
-   174.6701427372,
-   "2026-12-08T19:03:00+00:00"
+   174.66480841060002,
+   "2026-12-08T19:09:00+00:00"
   ]
  },
  "tg_offset": 585038439,
