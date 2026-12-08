@@ -425,7 +425,8 @@
   "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
   "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
   "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-  "https://investinglive.com/forex/bofa-says-buy-dollar-dips-sees-3-more-fed-hikes-and-a-6-euro-slide-on-french-risk/"
+  "https://investinglive.com/forex/bofa-says-buy-dollar-dips-sees-3-more-fed-hikes-and-a-6-euro-slide-on-french-risk/",
+  "https://www.boj.or.jp/en/about/organization/notice/index.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1846,7 +1847,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-08T02:40:23.797328+00:00",
+  "at": "2026-12-08T02:57:35.362136+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
