@@ -428,7 +428,8 @@
   "https://investinglive.com/forex/bofa-says-buy-dollar-dips-sees-3-more-fed-hikes-and-a-6-euro-slide-on-french-risk/",
   "https://www.boj.or.jp/en/about/organization/notice/index.htm",
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
-  "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488"
+  "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488",
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1787,7 +1788,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-08T07:30:17.046554+00:00",
+  "shock": "2026-12-08T07:35:16.188914+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2323,16 +2324,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08749,
-   "2026-12-08T07:28:00+00:00"
+   1.08709,
+   "2026-12-08T07:33:00+00:00"
   ],
   "USD/JPY": [
-   160.39101,
-   "2026-12-08T07:28:00+00:00"
+   160.40672,
+   "2026-12-08T07:33:00+00:00"
   ],
   "EUR/JPY": [
-   174.4236194649,
-   "2026-12-08T07:28:00+00:00"
+   174.3765412448,
+   "2026-12-08T07:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
