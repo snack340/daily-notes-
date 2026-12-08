@@ -435,7 +435,8 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
   "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
   "https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505",
-  "https://investinglive.com/forex/us-november-budget-deficit-184-billion-vs-173-billion-a-year-ago/"
+  "https://investinglive.com/forex/us-november-budget-deficit-184-billion-vs-173-billion-a-year-ago/",
+  "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1824,7 +1825,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-08T23:45:23.480485+00:00",
+  "shock": "2026-12-08T23:50:17.455113+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2369,16 +2370,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08645,
-   "2026-12-08T23:43:00+00:00"
+   1.08654,
+   "2026-12-08T23:48:00+00:00"
   ],
   "USD/JPY": [
-   160.76235,
-   "2026-12-08T23:43:00+00:00"
+   160.73475,
+   "2026-12-08T23:48:00+00:00"
   ],
   "EUR/JPY": [
-   174.6602551575,
-   "2026-12-08T23:43:00+00:00"
+   174.644735265,
+   "2026-12-08T23:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
