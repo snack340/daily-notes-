@@ -433,7 +433,8 @@
   "https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724",
   "https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995",
   "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
-  "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860"
+  "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
+  "https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1822,7 +1823,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-08T19:55:16.466953+00:00",
+  "shock": "2026-12-08T20:00:21.395805+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1881,7 +1882,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-08T19:40:19.171348+00:00",
+  "at": "2026-12-08T20:00:21.395653+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2367,16 +2368,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0864,
-   "2026-12-08T19:53:00+00:00"
+   1.08653,
+   "2026-12-08T19:58:00+00:00"
   ],
   "USD/JPY": [
-   160.76905,
-   "2026-12-08T19:53:00+00:00"
+   160.79439,
+   "2026-12-08T19:58:00+00:00"
   ],
   "EUR/JPY": [
-   174.65949591999998,
-   "2026-12-08T19:53:00+00:00"
+   174.7079285667,
+   "2026-12-08T19:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
