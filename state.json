@@ -422,7 +422,8 @@
   "https://investinglive.com/forex/eur-usd-rebounds-after-the-soft-us-nfp-report-but-a-less-hawkish-fed-is-needed-for-a-sustained-rally/",
   "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381",
   "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/",
-  "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf"
+  "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+  "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1781,7 +1782,7 @@
  ],
  "last_heartbeat": "2026-12-07",
  "last_run": {
-  "shock": "2026-12-08T00:25:27.745288+00:00",
+  "shock": "2026-12-08T00:30:17.366731+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2321,16 +2322,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08761,
-   "2026-12-08T00:24:00+00:00"
+   1.0875,
+   "2026-12-08T00:28:00+00:00"
   ],
   "USD/JPY": [
-   160.20088,
-   "2026-12-08T00:24:00+00:00"
+   160.18155,
+   "2026-12-08T00:28:00+00:00"
   ],
   "EUR/JPY": [
-   174.2360790968,
-   "2026-12-08T00:24:00+00:00"
+   174.19743562499997,
+   "2026-12-08T00:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
