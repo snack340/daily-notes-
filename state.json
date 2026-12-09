@@ -440,7 +440,8 @@
   "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
   "https://investinglive.com/forex/south-korea-q3-gdp-revised-up-to-1-1-as-s-p-says-won-still-undervalued-near-2-year-high/",
   "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
-  "http://www.boj.or.jp/en/paym/market/market2612.htm"
+  "http://www.boj.or.jp/en/paym/market/market2612.htm",
+  "https://www.boj.or.jp/en/paym/market/market2612.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1829,7 +1830,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-09T05:10:18.229847+00:00",
+  "shock": "2026-12-09T05:15:17.231465+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2375,15 +2376,15 @@
  "px": {
   "EUR/USD": [
    1.08625,
-   "2026-12-09T05:08:00+00:00"
+   "2026-12-09T05:13:00+00:00"
   ],
   "USD/JPY": [
-   160.99872,
-   "2026-12-09T05:08:00+00:00"
+   160.9704,
+   "2026-12-09T05:13:00+00:00"
   ],
   "EUR/JPY": [
-   174.88485959999997,
-   "2026-12-09T05:08:00+00:00"
+   174.854097,
+   "2026-12-09T05:13:00+00:00"
   ]
  },
  "tg_offset": 585038439,
