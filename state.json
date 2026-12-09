@@ -508,14 +508,7 @@
   "EUR|ECB President Lagarde Speaks|2026-12-09T09:10:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "EUR ECB President Lagarde Speaks",
-   "t": "2026-12-09T09:10:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
@@ -918,6 +911,33 @@
       "m60": -26.1,
       "peak": -27.1,
       "px": 173.68549
+     }
+    },
+    "fc": "n/a"
+   },
+   {
+    "date": "2026-12-09 09:10",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 2.4,
+      "m30": 0.1,
+      "m60": 6.4,
+      "peak": 6.4,
+      "px": 1.08703
+     },
+     "USD/JPY": {
+      "m5": -0.1,
+      "m30": -0.3,
+      "m60": 3.1,
+      "peak": -5.4,
+      "px": 161.25165
+     },
+     "EUR/JPY": {
+      "m5": 3.8,
+      "m30": -0.2,
+      "m60": 13.7,
+      "peak": 13.7,
+      "px": 175.28538
      }
     },
     "fc": "n/a"
@@ -1840,7 +1860,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-09T10:10:18.395157+00:00",
+  "shock": "2026-12-09T10:15:16.592391+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1899,7 +1919,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-09T09:55:19.414140+00:00",
+  "at": "2026-12-09T10:15:16.469271+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2385,16 +2405,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08698,
-   "2026-12-09T10:08:00+00:00"
+   1.0871,
+   "2026-12-09T10:13:00+00:00"
   ],
   "USD/JPY": [
-   161.22077,
-   "2026-12-09T10:08:00+00:00"
+   161.21798,
+   "2026-12-09T10:13:00+00:00"
   ],
   "EUR/JPY": [
-   175.2437525746,
-   "2026-12-09T10:08:00+00:00"
+   175.260066058,
+   "2026-12-09T10:13:00+00:00"
   ]
  },
  "tg_offset": 585038439,
