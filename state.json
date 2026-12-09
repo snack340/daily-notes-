@@ -446,7 +446,9 @@
   "https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615",
   "https://investinglive.com/forex/dollar-holds-steady-ahead-of-the-fed-but-usd-jpy-keeps-pushing-its-luck/",
   "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -545,7 +547,6 @@
   }
  ],
  "recent": [
-  "BoJ: (BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
   "BoJ: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
@@ -554,7 +555,8 @@
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
   "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
   "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-  "Investing.com: Citi sees USD/JPY intervention likely below 164 level"
+  "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
+  "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -1895,7 +1897,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-09T18:55:17.995988+00:00",
+  "shock": "2026-12-09T19:00:20.177218+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -1910,6 +1912,10 @@
   [
    "2026-12-09T18:50:17.772951+00:00",
    "critical"
+  ],
+  [
+   "2026-12-09T19:00:21.146062+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -1958,7 +1964,8 @@
   "philip r lane the euro yield curve 2026 versus 2019",
   "dollar hits 20 mth high on rate hike bets yen on intervention watch",
   "research paper households inflation expectations formation the role of perceived inflation and inflation experience",
-  "citi sees usd jpy intervention likely below 164 level"
+  "citi sees usd jpy intervention likely below 164 level",
+  "federal reserve board and federal open market committee release economic projections from the december 8 9 fomc meeting"
  ],
  "held": 0,
  "cal": {
@@ -2448,16 +2455,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08683,
-   "2026-12-09T18:53:00+00:00"
+   1.08724,
+   "2026-12-09T18:58:00+00:00"
   ],
   "USD/JPY": [
-   161.34008,
-   "2026-12-09T18:53:00+00:00"
+   161.24755,
+   "2026-12-09T18:58:00+00:00"
   ],
   "EUR/JPY": [
-   175.34923914639998,
-   "2026-12-09T18:53:00+00:00"
+   175.31478626199998,
+   "2026-12-09T18:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
