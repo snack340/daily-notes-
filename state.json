@@ -448,7 +448,8 @@
   "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+  "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1989,7 +1990,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-09T23:45:26.748438+00:00",
+  "shock": "2026-12-09T23:50:21.338557+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2539,20 +2540,20 @@
   "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
-  "commands": 0
+  "commands": 1
  },
  "px": {
   "EUR/USD": [
    1.08948,
-   "2026-12-09T23:44:00+00:00"
+   "2026-12-09T23:48:00+00:00"
   ],
   "USD/JPY": [
-   161.08354,
-   "2026-12-09T23:44:00+00:00"
+   161.08122,
+   "2026-12-09T23:48:00+00:00"
   ],
   "EUR/JPY": [
-   175.4972951592,
-   "2026-12-09T23:44:00+00:00"
+   175.4947675656,
+   "2026-12-09T23:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
