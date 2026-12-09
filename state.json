@@ -438,7 +438,8 @@
   "https://investinglive.com/forex/us-november-budget-deficit-184-billion-vs-173-billion-a-year-ago/",
   "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
   "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
-  "https://investinglive.com/forex/south-korea-q3-gdp-revised-up-to-1-1-as-s-p-says-won-still-undervalued-near-2-year-high/"
+  "https://investinglive.com/forex/south-korea-q3-gdp-revised-up-to-1-1-as-s-p-says-won-still-undervalued-near-2-year-high/",
+  "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1827,7 +1828,7 @@
  ],
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "shock": "2026-12-09T03:35:17.105557+00:00",
+  "shock": "2026-12-09T03:40:17.619591+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2372,16 +2373,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08657,
-   "2026-12-09T03:33:00+00:00"
+   1.08648,
+   "2026-12-09T03:38:00+00:00"
   ],
   "USD/JPY": [
-   160.83566,
-   "2026-12-09T03:33:00+00:00"
+   160.84322,
+   "2026-12-09T03:38:00+00:00"
   ],
   "EUR/JPY": [
-   174.7592030862,
-   "2026-12-09T03:33:00+00:00"
+   174.7529416656,
+   "2026-12-09T03:38:00+00:00"
   ]
  },
  "tg_offset": 585038439,
