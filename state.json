@@ -1996,7 +1996,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-10T05:20:17.704632+00:00",
+  "shock": "2026-12-10T05:25:16.616496+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2057,7 +2057,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-10T05:05:28.926498+00:00",
+  "at": "2026-12-10T05:25:16.609750+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2536,7 +2536,7 @@
  "fails": {
   "events": 0,
   "surprises": 0,
-  "shock": 1,
+  "shock": 2,
   "headlines": 0,
   "heartbeat": 0,
   "commands": 0
