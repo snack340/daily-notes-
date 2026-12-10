@@ -547,14 +547,7 @@
   "USD|30-y Bond Auction|2026-12-10T18:01:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD 30-y Bond Auction",
-   "t": "2026-12-10T18:01:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
@@ -592,6 +585,33 @@
       "m60": 12.3,
       "peak": 12.9,
       "px": 176.64446
+     }
+    },
+    "fc": "n/a"
+   },
+   {
+    "date": "2026-12-10 18:01",
+    "pairs": {
+     "EUR/USD": {
+      "m5": -3.8,
+      "m30": -3.0,
+      "m60": -6.9,
+      "peak": -7.1,
+      "px": 1.07851
+     },
+     "USD/JPY": {
+      "m5": 1.3,
+      "m30": -4.1,
+      "m60": -0.1,
+      "peak": -8.0,
+      "px": 161.52925
+     },
+     "EUR/JPY": {
+      "m5": -4.8,
+      "m30": -9.3,
+      "m60": -11.3,
+      "peak": -12.7,
+      "px": 174.21091
      }
     },
     "fc": "n/a"
@@ -2138,7 +2158,7 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T19:05:17.540939+00:00",
+  "shock": "2026-12-10T19:10:17.365456+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2686,16 +2706,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07857,
-   "2026-12-10T19:03:00+00:00"
+   1.07828,
+   "2026-12-10T19:08:00+00:00"
   ],
   "USD/JPY": [
-   161.52824,
-   "2026-12-10T19:03:00+00:00"
+   161.4967,
+   "2026-12-10T19:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.2195138168,
-   "2026-12-10T19:03:00+00:00"
+   174.138661676,
+   "2026-12-10T19:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
