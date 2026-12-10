@@ -450,7 +450,9 @@
   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
   "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-  "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
+  "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+  "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+  "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1991,7 +1993,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-10T01:55:16.775585+00:00",
+  "shock": "2026-12-10T02:00:20.929155+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00"
  },
  "sent_log": [
@@ -2545,16 +2547,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08871,
-   "2026-12-10T01:53:00+00:00"
+   1.08866,
+   "2026-12-10T01:58:00+00:00"
   ],
   "USD/JPY": [
-   160.7969,
-   "2026-12-10T01:53:00+00:00"
+   160.86919,
+   "2026-12-10T01:58:00+00:00"
   ],
   "EUR/JPY": [
-   175.061192999,
-   "2026-12-10T01:53:00+00:00"
+   175.1318523854,
+   "2026-12-10T01:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
