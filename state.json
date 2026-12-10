@@ -1994,15 +1994,19 @@
   "Investing.com",
   "investingLive"
  ],
- "last_heartbeat": "2026-12-09",
+ "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T05:55:22.543005+00:00",
+  "shock": "2026-12-10T06:00:19.204189+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
    "2026-12-10T05:30:17.637539+00:00",
+   "critical"
+  ],
+  [
+   "2026-12-10T06:00:20.633542+00:00",
    "critical"
   ]
  ],
@@ -2537,7 +2541,7 @@
  "fails": {
   "events": 0,
   "surprises": 0,
-  "shock": 2,
+  "shock": 3,
   "headlines": 0,
   "heartbeat": 0,
   "commands": 0
