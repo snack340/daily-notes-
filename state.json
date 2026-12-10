@@ -456,7 +456,8 @@
   "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
   "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
   "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
-  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+  "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -1997,7 +1998,7 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T07:24:35.106396+00:00",
+  "shock": "2026-12-10T07:30:18.116672+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2063,7 +2064,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-10T07:10:21.511343+00:00",
+  "at": "2026-12-10T07:30:18.109374+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2549,16 +2550,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08723,
-   "2026-12-10T07:23:00+00:00"
+   1.08725,
+   "2026-12-10T07:28:00+00:00"
   ],
   "USD/JPY": [
-   160.99662,
-   "2026-12-10T07:23:00+00:00"
+   160.98493,
+   "2026-12-10T07:28:00+00:00"
   ],
   "EUR/JPY": [
-   175.0403551626,
-   "2026-12-10T07:23:00+00:00"
+   175.0308651425,
+   "2026-12-10T07:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
