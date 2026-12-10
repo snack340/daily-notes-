@@ -1996,7 +1996,7 @@
  ],
  "last_heartbeat": "2026-12-09",
  "last_run": {
-  "shock": "2026-12-10T05:44:58.961300+00:00",
+  "shock": "2026-12-10T05:50:18.433795+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2537,7 +2537,7 @@
  "fails": {
   "events": 0,
   "surprises": 0,
-  "shock": 0,
+  "shock": 1,
   "headlines": 0,
   "heartbeat": 0,
   "commands": 0
