@@ -2537,7 +2537,7 @@
  "fails": {
   "events": 0,
   "surprises": 0,
-  "shock": 6,
+  "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
   "commands": 0
