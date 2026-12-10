@@ -543,10 +543,18 @@
   "USD|Core CPI m/m|2026-12-10T13:30:00+00:00|soon",
   "USD|Core CPI y/y|2026-12-10T13:30:00+00:00|soon",
   "USD|CPI m/m|2026-12-10T13:30:00+00:00|soon",
-  "USD|CPI y/y|2026-12-10T13:30:00+00:00|soon"
+  "USD|CPI y/y|2026-12-10T13:30:00+00:00|soon",
+  "USD|30-y Bond Auction|2026-12-10T18:01:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD 30-y Bond Auction",
+   "t": "2026-12-10T18:01:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
@@ -2130,26 +2138,14 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T17:30:19.261240+00:00",
+  "shock": "2026-12-10T17:35:17.809644+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-10T14:05:28.179486+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-10T14:35:18.831476+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-10T14:40:19.359049+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-10T15:05:20.955597+00:00",
-   "critical"
+   "2026-12-10T17:35:17.630348+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -2690,16 +2686,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07964,
-   "2026-12-10T17:28:00+00:00"
+   1.07929,
+   "2026-12-10T17:33:00+00:00"
   ],
   "USD/JPY": [
-   161.54825,
-   "2026-12-10T17:28:00+00:00"
+   161.60413,
+   "2026-12-10T17:33:00+00:00"
   ],
   "EUR/JPY": [
-   174.41395262999998,
-   "2026-12-10T17:28:00+00:00"
+   174.4177214677,
+   "2026-12-10T17:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
