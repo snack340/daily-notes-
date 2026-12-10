@@ -461,7 +461,8 @@
   "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
   "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
   "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
-  "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713"
+  "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+  "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2002,7 +2003,7 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T12:15:18.309382+00:00",
+  "shock": "2026-12-10T12:20:17.665922+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2554,16 +2555,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08689,
-   "2026-12-10T12:13:00+00:00"
+   1.08704,
+   "2026-12-10T12:18:00+00:00"
   ],
   "USD/JPY": [
-   161.14569,
-   "2026-12-10T12:13:00+00:00"
+   161.16706,
+   "2026-12-10T12:18:00+00:00"
   ],
   "EUR/JPY": [
-   175.1476390041,
-   "2026-12-10T12:13:00+00:00"
+   175.1950409024,
+   "2026-12-10T12:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
