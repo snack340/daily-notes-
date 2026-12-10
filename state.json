@@ -532,10 +532,39 @@
   "USD|Federal Funds Rate|2026-12-09T19:00:00+00:00|soon",
   "USD|FOMC Economic Projections|2026-12-09T19:00:00+00:00|soon",
   "USD|FOMC Statement|2026-12-09T19:00:00+00:00|soon",
-  "USD|FOMC Press Conference|2026-12-09T19:30:00+00:00|soon"
+  "USD|FOMC Press Conference|2026-12-09T19:30:00+00:00|soon",
+  "USD|Core CPI m/m|2026-12-10T13:30:00+00:00",
+  "USD|Core CPI y/y|2026-12-10T13:30:00+00:00",
+  "USD|CPI m/m|2026-12-10T13:30:00+00:00",
+  "USD|CPI y/y|2026-12-10T13:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD Core CPI m/m",
+   "t": "2026-12-10T13:30:00+00:00",
+   "high": true,
+   "fc": "0.2%"
+  },
+  {
+   "title": "USD Core CPI y/y",
+   "t": "2026-12-10T13:30:00+00:00",
+   "high": true,
+   "fc": "2.9%"
+  },
+  {
+   "title": "USD CPI m/m",
+   "t": "2026-12-10T13:30:00+00:00",
+   "high": true,
+   "fc": "-0.1%"
+  },
+  {
+   "title": "USD CPI y/y",
+   "t": "2026-12-10T13:30:00+00:00",
+   "high": true,
+   "fc": "3.7%"
+  }
+ ],
  "recent": [
   "ECB: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
   "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
@@ -2003,17 +2032,13 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-10T12:25:20.503545+00:00",
+  "shock": "2026-12-10T12:30:23.802364+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-10T05:30:17.637539+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-10T06:00:20.633542+00:00",
+   "2026-12-10T12:30:23.574696+00:00",
    "critical"
   ]
  ],
@@ -2069,7 +2094,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-10T12:10:30.412164+00:00",
+  "at": "2026-12-10T12:30:23.557382+00:00",
   "raw": [
    {
     "title": "Leading Indicators",
@@ -2556,15 +2581,15 @@
  "px": {
   "EUR/USD": [
    1.08698,
-   "2026-12-10T12:23:00+00:00"
+   "2026-12-10T12:28:00+00:00"
   ],
   "USD/JPY": [
-   161.17508,
-   "2026-12-10T12:23:00+00:00"
+   161.15522,
+   "2026-12-10T12:28:00+00:00"
   ],
   "EUR/JPY": [
-   175.19408845840002,
-   "2026-12-10T12:23:00+00:00"
+   175.17250103560002,
+   "2026-12-10T12:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
