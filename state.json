@@ -475,7 +475,8 @@
   "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
   "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
   "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
-  "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/"
+  "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/",
+  "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2168,7 +2169,7 @@
  ],
  "last_heartbeat": "2026-12-11",
  "last_run": {
-  "shock": "2026-12-11T06:15:29.442612+00:00",
+  "shock": "2026-12-11T06:20:18.200587+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2718,16 +2719,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07749,
-   "2026-12-11T06:13:00+00:00"
+   1.07791,
+   "2026-12-11T06:18:00+00:00"
   ],
   "USD/JPY": [
-   161.53711,
-   "2026-12-11T06:13:00+00:00"
+   161.51178,
+   "2026-12-11T06:18:00+00:00"
   ],
   "EUR/JPY": [
-   174.05462065390003,
-   "2026-12-11T06:13:00+00:00"
+   174.09516277979998,
+   "2026-12-11T06:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
