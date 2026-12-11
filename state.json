@@ -567,14 +567,7 @@
   "USD|FOMC Member Waller Speaks|2026-12-11T19:00:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD FOMC Member Waller Speaks",
-   "t": "2026-12-11T19:00:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
@@ -2168,6 +2161,35 @@
     },
     "fc": "3.7%"
    }
+  ],
+  "USD FOMC Member Waller Speaks": [
+   {
+    "date": "2026-12-11 19:00",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 1.5,
+      "m30": 0.6,
+      "m60": 2.0,
+      "peak": 3.9,
+      "px": 1.07833
+     },
+     "USD/JPY": {
+      "m5": -0.7,
+      "m30": -1.7,
+      "m60": 0.4,
+      "peak": -3.1,
+      "px": 161.40229
+     },
+     "EUR/JPY": {
+      "m5": 1.7,
+      "m30": -0.8,
+      "m60": 3.6,
+      "peak": 6.8,
+      "px": 174.04493
+     }
+    },
+    "fc": "n/a"
+   }
   ]
  },
  "last_shock": {
@@ -2185,7 +2207,7 @@
  ],
  "last_heartbeat": "2026-12-11",
  "last_run": {
-  "shock": "2026-12-11T20:00:20.609617+00:00",
+  "shock": "2026-12-11T20:05:21.786798+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2735,16 +2757,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07821,
-   "2026-12-11T19:58:00+00:00"
+   1.07819,
+   "2026-12-11T20:03:00+00:00"
   ],
   "USD/JPY": [
-   161.41167,
-   "2026-12-11T19:58:00+00:00"
+   161.39256,
+   "2026-12-11T20:03:00+00:00"
   ],
   "EUR/JPY": [
-   174.03567671069996,
-   "2026-12-11T19:58:00+00:00"
+   174.0118442664,
+   "2026-12-11T20:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
