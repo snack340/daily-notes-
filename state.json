@@ -469,7 +469,9 @@
   "https://investinglive.com/forex/us-sells-30-year-bonds-at-5-300/",
   "https://investinglive.com/forex/light-friday-calendar-after-a-big-kiwi-week-rbnz-hike-no-match-for-a-surging-us-dollar/",
   "https://investinglive.com/forex/explainer-how-japan-could-use-a-fed-facility-to-fund-its-next-yen-intervention/",
-  "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60/"
+  "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60/",
+  "https://investinglive.com/forex/can-ai-predict-the-next-yen-intervention-3-reasons-the-robot-can-t-name-the-day/",
+  "https://investinglive.com/forex/state-street-says-japan-has-staked-its-credibility-on-the-yen-s-mid-160s-line/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -553,7 +555,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "investingLive: Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
@@ -562,7 +563,8 @@
   "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
   "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
   "Investing.com: Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
-  "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention"
+  "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
+  "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -2162,13 +2164,17 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-11T03:05:30.320603+00:00",
+  "shock": "2026-12-11T03:10:17.416818+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
    "2026-12-11T02:15:23.527502+00:00",
+   "critical"
+  ],
+  [
+   "2026-12-11T03:10:19.019234+00:00",
    "critical"
   ]
  ],
@@ -2221,7 +2227,8 @@
   "citi sees usd jpy intervention likely below 164 level",
   "federal reserve board and federal open market committee release economic projections from the december 8 9 fomc meeting",
   "asia fx yen hovers near intervention zone as dollar firms after fed hike",
-  "explainer how japan could use a fed facility to fund its next yen intervention"
+  "explainer how japan could use a fed facility to fund its next yen intervention",
+  "can ai predict the next yen intervention 3 reasons the robot can t name the day"
  ],
  "held": 0,
  "cal": {
@@ -2711,16 +2718,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0772,
-   "2026-12-11T03:04:00+00:00"
+   1.07738,
+   "2026-12-11T03:08:00+00:00"
   ],
   "USD/JPY": [
-   161.5564,
-   "2026-12-11T03:04:00+00:00"
+   161.52798,
+   "2026-12-11T03:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.02855408,
-   "2026-12-11T03:04:00+00:00"
+   174.0270150924,
+   "2026-12-11T03:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
