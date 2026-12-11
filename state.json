@@ -482,7 +482,8 @@
   "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
   "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024",
   "https://www.investing.com/news/forex-news/which-major-currencies-have-the-strongest-setup-for-the-next-6-to-12-months-93CH-5082053",
-  "https://investinglive.com/forex/indian-rupee-jumps-as-oil-prices-tumble-on-renewed-hopes-of-middle-east-de-escalation-what-s-next/"
+  "https://investinglive.com/forex/indian-rupee-jumps-as-oil-prices-tumble-on-renewed-hopes-of-middle-east-de-escalation-what-s-next/",
+  "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2175,7 +2176,7 @@
  ],
  "last_heartbeat": "2026-12-11",
  "last_run": {
-  "shock": "2026-12-11T15:55:17.395658+00:00",
+  "shock": "2026-12-11T16:00:29.326698+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2725,16 +2726,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07875,
-   "2026-12-11T15:53:00+00:00"
+   1.07852,
+   "2026-12-11T15:59:00+00:00"
   ],
   "USD/JPY": [
-   161.28707,
-   "2026-12-11T15:53:00+00:00"
+   161.27344,
+   "2026-12-11T15:59:00+00:00"
   ],
   "EUR/JPY": [
-   173.9884267625,
-   "2026-12-11T15:53:00+00:00"
+   173.9366305088,
+   "2026-12-11T15:59:00+00:00"
   ]
  },
  "tg_offset": 585038439,
