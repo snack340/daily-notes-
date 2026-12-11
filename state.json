@@ -477,7 +477,10 @@
   "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
   "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/",
   "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
-  "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
+  "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493",
+  "https://www.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5082031",
+  "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
+  "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2170,7 +2173,7 @@
  ],
  "last_heartbeat": "2026-12-11",
  "last_run": {
-  "shock": "2026-12-11T13:35:17.721498+00:00",
+  "shock": "2026-12-11T13:40:19.276623+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2720,16 +2723,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.08153,
-   "2026-12-11T13:33:00+00:00"
+   1.08125,
+   "2026-12-11T13:38:00+00:00"
   ],
   "USD/JPY": [
-   161.19571,
-   "2026-12-11T13:33:00+00:00"
+   161.17627,
+   "2026-12-11T13:38:00+00:00"
   ],
   "EUR/JPY": [
-   174.3379962363,
-   "2026-12-11T13:33:00+00:00"
+   174.2718419375,
+   "2026-12-11T13:38:00+00:00"
   ]
  },
  "tg_offset": 585038439,
