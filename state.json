@@ -473,7 +473,8 @@
   "https://investinglive.com/forex/can-ai-predict-the-next-yen-intervention-3-reasons-the-robot-can-t-name-the-day/",
   "https://investinglive.com/forex/state-street-says-japan-has-staked-its-credibility-on-the-yen-s-mid-160s-line/",
   "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
-  "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
+  "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+  "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2166,7 +2167,7 @@
  ],
  "last_heartbeat": "2026-12-10",
  "last_run": {
-  "shock": "2026-12-11T05:05:20.270788+00:00",
+  "shock": "2026-12-11T05:10:19.249195+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2720,16 +2721,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07752,
-   "2026-12-11T05:03:00+00:00"
+   1.0776,
+   "2026-12-11T05:08:00+00:00"
   ],
   "USD/JPY": [
-   161.62636,
-   "2026-12-11T05:03:00+00:00"
+   161.61196,
+   "2026-12-11T05:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.15563542720002,
-   "2026-12-11T05:03:00+00:00"
+   174.153048096,
+   "2026-12-11T05:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
