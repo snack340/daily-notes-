@@ -486,7 +486,8 @@
   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
   "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
   "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
-  "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+  "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+  "https://www.investing.com/news/forex-news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks-5083915"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2293,7 +2294,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-13T11:00:25.072010+00:00",
+  "at": "2026-12-13T11:15:28.044749+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
