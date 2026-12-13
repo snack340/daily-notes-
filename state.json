@@ -488,7 +488,8 @@
   "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
   "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
   "https://www.investing.com/news/forex-news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks-5083915",
-  "https://investinglive.com/forex/monday-open-indicative-forex-prices-14-december-2026-why-this-matters-to-prop-traders/"
+  "https://investinglive.com/forex/monday-open-indicative-forex-prices-14-december-2026-why-this-matters-to-prop-traders/",
+  "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2231,7 +2232,7 @@
  ],
  "last_heartbeat": "2026-12-13",
  "last_run": {
-  "shock": "2026-12-13T23:45:22.514876+00:00",
+  "shock": "2026-12-13T23:50:16.155021+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2837,16 +2838,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07856,
-   "2026-12-13T23:44:00+00:00"
+   1.07864,
+   "2026-12-13T23:48:00+00:00"
   ],
   "USD/JPY": [
-   161.42834,
-   "2026-12-13T23:44:00+00:00"
+   161.40973,
+   "2026-12-13T23:48:00+00:00"
   ],
   "EUR/JPY": [
-   174.11015039039998,
-   "2026-12-13T23:44:00+00:00"
+   174.1029911672,
+   "2026-12-13T23:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
