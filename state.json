@@ -499,7 +499,8 @@
   "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
   "https://investinglive.com/forex/market-outlook-for-the-week-of-14th-18th-december/",
   "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
-  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2242,7 +2243,7 @@
  ],
  "last_heartbeat": "2026-12-14",
  "last_run": {
-  "shock": "2026-12-14T16:40:18.675452+00:00",
+  "shock": "2026-12-14T16:45:19.838996+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2848,16 +2849,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0745,
-   "2026-12-14T16:38:00+00:00"
+   1.07463,
+   "2026-12-14T16:43:00+00:00"
   ],
   "USD/JPY": [
-   161.82044,
-   "2026-12-14T16:38:00+00:00"
+   161.80711,
+   "2026-12-14T16:43:00+00:00"
   ],
   "EUR/JPY": [
-   173.87606277999998,
-   "2026-12-14T16:38:00+00:00"
+   173.8827746193,
+   "2026-12-14T16:43:00+00:00"
   ]
  },
  "tg_offset": 585038439,
