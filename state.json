@@ -498,7 +498,8 @@
   "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
   "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
   "https://investinglive.com/forex/market-outlook-for-the-week-of-14th-18th-december/",
-  "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
+  "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2241,7 +2242,7 @@
  ],
  "last_heartbeat": "2026-12-14",
  "last_run": {
-  "shock": "2026-12-14T15:00:20.306235+00:00",
+  "shock": "2026-12-14T15:05:18.623874+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2305,7 +2306,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-14T14:45:26.798338+00:00",
+  "at": "2026-12-14T15:05:18.623663+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -2847,16 +2848,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07489,
-   "2026-12-14T14:58:00+00:00"
+   1.07503,
+   "2026-12-14T15:03:00+00:00"
   ],
   "USD/JPY": [
-   161.84908,
-   "2026-12-14T14:58:00+00:00"
+   161.82444,
+   "2026-12-14T15:03:00+00:00"
   ],
   "EUR/JPY": [
-   173.96995760119998,
-   "2026-12-14T14:58:00+00:00"
+   173.9661277332,
+   "2026-12-14T15:03:00+00:00"
   ]
  },
  "tg_offset": 585038439,
