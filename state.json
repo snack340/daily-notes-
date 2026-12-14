@@ -501,7 +501,8 @@
   "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-  "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777"
+  "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777",
+  "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2244,7 +2245,7 @@
  ],
  "last_heartbeat": "2026-12-14",
  "last_run": {
-  "shock": "2026-12-14T23:45:18.654040+00:00",
+  "shock": "2026-12-14T23:50:24.602195+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2308,7 +2309,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-14T23:35:24.135909+00:00",
+  "at": "2026-12-14T23:50:24.602003+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -2850,16 +2851,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07431,
-   "2026-12-14T23:43:00+00:00"
+   1.07424,
+   "2026-12-14T23:48:00+00:00"
   ],
   "USD/JPY": [
-   161.81871,
-   "2026-12-14T23:43:00+00:00"
+   161.82357,
+   "2026-12-14T23:48:00+00:00"
   ],
   "EUR/JPY": [
-   173.84345834010003,
-   "2026-12-14T23:43:00+00:00"
+   173.8373518368,
+   "2026-12-14T23:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
