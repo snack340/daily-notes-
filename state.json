@@ -493,7 +493,8 @@
   "https://investinglive.com/forex/nzd-outlook-cut-across-four-years-as-nzier-forecasters-lift-growth-and-inflation-views/",
   "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
   "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
-  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm"
+  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+  "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2236,7 +2237,7 @@
  ],
  "last_heartbeat": "2026-12-13",
  "last_run": {
-  "shock": "2026-12-14T04:30:17.901565+00:00",
+  "shock": "2026-12-14T04:35:17.297618+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2300,7 +2301,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-14T04:20:17.092552+00:00",
+  "at": "2026-12-14T04:35:17.297419+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -2842,16 +2843,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07898,
-   "2026-12-14T04:28:00+00:00"
+   1.07894,
+   "2026-12-14T04:33:00+00:00"
   ],
   "USD/JPY": [
-   161.39386,
-   "2026-12-14T04:28:00+00:00"
+   161.35756,
+   "2026-12-14T04:33:00+00:00"
   ],
   "EUR/JPY": [
-   174.1407470628,
-   "2026-12-14T04:28:00+00:00"
+   174.09512578640002,
+   "2026-12-14T04:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
