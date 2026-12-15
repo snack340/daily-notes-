@@ -588,10 +588,25 @@
   "USD|CPI m/m|2026-12-10T13:30:00+00:00|soon",
   "USD|CPI y/y|2026-12-10T13:30:00+00:00|soon",
   "USD|30-y Bond Auction|2026-12-10T18:01:00+00:00",
-  "USD|FOMC Member Waller Speaks|2026-12-11T19:00:00+00:00"
+  "USD|FOMC Member Waller Speaks|2026-12-11T19:00:00+00:00",
+  "USD|Core PPI m/m|2026-12-15T13:30:00+00:00",
+  "USD|PPI m/m|2026-12-15T13:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD Core PPI m/m",
+   "t": "2026-12-15T13:30:00+00:00",
+   "high": true,
+   "fc": "0.2%"
+  },
+  {
+   "title": "USD PPI m/m",
+   "t": "2026-12-15T13:30:00+00:00",
+   "high": true,
+   "fc": "-0.1%"
+  }
+ ],
  "recent": [
   "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
@@ -2251,13 +2266,13 @@
  ],
  "last_heartbeat": "2026-12-15",
  "last_run": {
-  "shock": "2026-12-15T12:25:19.460875+00:00",
+  "shock": "2026-12-15T12:30:22.008094+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-15T06:00:29.670662+00:00",
+   "2026-12-15T12:30:21.854534+00:00",
    "critical"
   ]
  ],
@@ -2857,16 +2872,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0726,
-   "2026-12-15T12:23:00+00:00"
+   1.07313,
+   "2026-12-15T12:29:00+00:00"
   ],
   "USD/JPY": [
-   162.07443,
-   "2026-12-15T12:23:00+00:00"
+   162.03364,
+   "2026-12-15T12:29:00+00:00"
   ],
   "EUR/JPY": [
-   173.841033618,
-   "2026-12-15T12:23:00+00:00"
+   173.8831600932,
+   "2026-12-15T12:29:00+00:00"
   ]
  },
  "tg_offset": 585038439,
