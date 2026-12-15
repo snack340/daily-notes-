@@ -509,7 +509,8 @@
   "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
   "https://www.investing.com/news/forex-news/goldman-sachs-holds-eurusd-forecast-at-108-sees-no-reversal-ahead-93CH-5086913",
   "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-  "https://investinglive.com/forex/crowded-us-dollar-positioning-raises-reversal-risk-as-eur-usd-tests-a-major-support/"
+  "https://investinglive.com/forex/crowded-us-dollar-positioning-raises-reversal-risk-as-eur-usd-tests-a-major-support/",
+  "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2310,7 +2311,7 @@
  ],
  "last_heartbeat": "2026-12-15",
  "last_run": {
-  "shock": "2026-12-15T19:05:30.168373+00:00",
+  "shock": "2026-12-15T19:10:20.193972+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2920,16 +2921,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07677,
-   "2026-12-15T19:03:00+00:00"
+   1.07678,
+   "2026-12-15T19:08:00+00:00"
   ],
   "USD/JPY": [
-   161.77741,
-   "2026-12-15T19:03:00+00:00"
+   161.77199,
+   "2026-12-15T19:08:00+00:00"
   ],
   "EUR/JPY": [
-   174.1970617657,
-   "2026-12-15T19:03:00+00:00"
+   174.1928433922,
+   "2026-12-15T19:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
