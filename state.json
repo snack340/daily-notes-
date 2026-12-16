@@ -514,7 +514,8 @@
   "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
   "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301",
   "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423",
-  "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+  "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -611,7 +612,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "ECB: Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
   "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
@@ -620,7 +620,8 @@
   "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
   "Investing.com: Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
   "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
-  "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day"
+  "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
+  "Investing.com: Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -2485,17 +2486,13 @@
  ],
  "last_heartbeat": "2026-12-16",
  "last_run": {
-  "shock": "2026-12-16T19:25:17.028057+00:00",
+  "shock": "2026-12-16T19:30:22.284813+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-16T13:40:21.910898+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-16T14:35:23.601456+00:00",
+   "2026-12-16T19:30:23.929981+00:00",
    "critical"
   ]
  ],
@@ -2549,7 +2546,8 @@
   "federal reserve board and federal open market committee release economic projections from the december 8 9 fomc meeting",
   "asia fx yen hovers near intervention zone as dollar firms after fed hike",
   "explainer how japan could use a fed facility to fund its next yen intervention",
-  "can ai predict the next yen intervention 3 reasons the robot can t name the day"
+  "can ai predict the next yen intervention 3 reasons the robot can t name the day",
+  "loonie slips hovers near march 2025 lows amid surge in u s dollar"
  ],
  "held": 0,
  "cal": {
@@ -3096,15 +3094,15 @@
  "px": {
   "EUR/USD": [
    1.0665,
-   "2026-12-16T19:23:00+00:00"
+   "2026-12-16T19:28:00+00:00"
   ],
   "USD/JPY": [
-   162.23666,
-   "2026-12-16T19:23:00+00:00"
+   162.26157,
+   "2026-12-16T19:28:00+00:00"
   ],
   "EUR/JPY": [
-   173.02539789,
-   "2026-12-16T19:23:00+00:00"
+   173.051964405,
+   "2026-12-16T19:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
