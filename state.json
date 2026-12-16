@@ -511,7 +511,8 @@
   "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
   "https://investinglive.com/forex/crowded-us-dollar-positioning-raises-reversal-risk-as-eur-usd-tests-a-major-support/",
   "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074",
-  "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
+  "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+  "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2424,7 +2425,7 @@
  ],
  "last_heartbeat": "2026-12-16",
  "last_run": {
-  "shock": "2026-12-16T09:45:19.014094+00:00",
+  "shock": "2026-12-16T09:50:26.550393+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3034,16 +3035,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07203,
-   "2026-12-16T09:43:00+00:00"
+   1.07207,
+   "2026-12-16T09:48:00+00:00"
   ],
   "USD/JPY": [
-   162.11068,
-   "2026-12-16T09:43:00+00:00"
+   162.09424,
+   "2026-12-16T09:48:00+00:00"
   ],
   "EUR/JPY": [
-   173.7875122804,
-   "2026-12-16T09:43:00+00:00"
+   173.77637187680003,
+   "2026-12-16T09:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
