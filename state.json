@@ -516,7 +516,8 @@
   "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423",
   "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
   "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780",
-  "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809"
+  "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
+  "http://www.boj.or.jp/en/statistics/sj/sj.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2487,7 +2488,7 @@
  ],
  "last_heartbeat": "2026-12-16",
  "last_run": {
-  "shock": "2026-12-16T23:45:16.498783+00:00",
+  "shock": "2026-12-16T23:50:22.276111+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2552,7 +2553,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-16T23:30:17.741266+00:00",
+  "at": "2026-12-16T23:50:22.270121+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -3094,16 +3095,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06717,
-   "2026-12-16T23:43:00+00:00"
+   1.06726,
+   "2026-12-16T23:49:00+00:00"
   ],
   "USD/JPY": [
-   162.14855,
-   "2026-12-16T23:43:00+00:00"
+   162.14178,
+   "2026-12-16T23:49:00+00:00"
   ],
   "EUR/JPY": [
-   173.0400681035,
-   "2026-12-16T23:43:00+00:00"
+   173.04743612280004,
+   "2026-12-16T23:49:00+00:00"
   ]
  },
  "tg_offset": 585038439,
