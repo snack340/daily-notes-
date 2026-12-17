@@ -523,7 +523,8 @@
   "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
   "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-  "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+  "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -633,12 +634,6 @@
    "high": true,
    "fc": "n/a",
    "quick": true
-  },
-  {
-   "title": "USD Philly Fed Manufacturing Index",
-   "t": "2026-12-17T13:30:00+00:00",
-   "high": false,
-   "fc": "12.3"
   }
  ],
  "recent": [
@@ -1276,6 +1271,33 @@
     "fc": "20.6",
     "actual": "6.3",
     "dir": "below"
+   },
+   {
+    "date": "2026-12-17 13:30",
+    "pairs": {
+     "EUR/USD": {
+      "m5": 0.5,
+      "m30": -12.8,
+      "m60": -15.4,
+      "peak": -23.6,
+      "px": 1.06977
+     },
+     "USD/JPY": {
+      "m5": -7.7,
+      "m30": -2.1,
+      "m60": 13.0,
+      "peak": 15.6,
+      "px": 161.41802
+     },
+     "EUR/JPY": {
+      "m5": -7.4,
+      "m30": -22.9,
+      "m60": -10.9,
+      "peak": -32.8,
+      "px": 172.68016
+     }
+    },
+    "fc": "12.3"
    }
   ],
   "USD Unemployment Claims": [
@@ -2603,7 +2625,7 @@
  ],
  "last_heartbeat": "2026-12-17",
  "last_run": {
-  "shock": "2026-12-17T14:30:18.843961+00:00",
+  "shock": "2026-12-17T14:35:20.139720+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3226,16 +3248,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0696,
-   "2026-12-17T14:28:00+00:00"
+   1.07029,
+   "2026-12-17T14:33:00+00:00"
   ],
   "USD/JPY": [
-   161.40032,
-   "2026-12-17T14:28:00+00:00"
+   161.42824,
+   "2026-12-17T14:33:00+00:00"
   ],
   "EUR/JPY": [
-   172.63378227200002,
-   "2026-12-17T14:28:00+00:00"
+   172.77503098959997,
+   "2026-12-17T14:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
