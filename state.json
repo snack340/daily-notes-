@@ -613,10 +613,18 @@
   "USD|Core Retail Sales m/m|2026-12-16T13:30:00+00:00",
   "USD|Retail Sales m/m|2026-12-16T13:30:00+00:00",
   "USD|Core Retail Sales m/m|2026-12-16T13:30:00+00:00|soon",
-  "USD|Retail Sales m/m|2026-12-16T13:30:00+00:00|soon"
+  "USD|Retail Sales m/m|2026-12-16T13:30:00+00:00|soon",
+  "EUR|EU Economic Summit|2026-12-17T11:15:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "EUR EU Economic Summit",
+   "t": "2026-12-17T11:15:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
@@ -2492,14 +2500,14 @@
  ],
  "last_heartbeat": "2026-12-17",
  "last_run": {
-  "shock": "2026-12-17T10:40:17.615932+00:00",
+  "shock": "2026-12-17T10:45:16.467054+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-17T06:00:20.805177+00:00",
-   "critical"
+   "2026-12-17T10:45:16.360614+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -3099,16 +3107,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07081,
-   "2026-12-17T10:38:00+00:00"
+   1.07121,
+   "2026-12-17T10:43:00+00:00"
   ],
   "USD/JPY": [
-   161.9163,
-   "2026-12-17T10:38:00+00:00"
+   161.90996,
+   "2026-12-17T10:43:00+00:00"
   ],
   "EUR/JPY": [
-   173.38159320300002,
-   "2026-12-17T10:38:00+00:00"
+   173.4395682516,
+   "2026-12-17T10:43:00+00:00"
   ]
  },
  "tg_offset": 585038439,
