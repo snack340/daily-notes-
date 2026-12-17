@@ -519,7 +519,8 @@
   "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
   "http://www.boj.or.jp/en/statistics/sj/sj.htm",
   "https://www.boj.or.jp/en/statistics/sj/sj.htm",
-  "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
+  "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
+  "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2490,7 +2491,7 @@
  ],
  "last_heartbeat": "2026-12-17",
  "last_run": {
-  "shock": "2026-12-17T09:15:17.764339+00:00",
+  "shock": "2026-12-17T09:20:18.035436+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3097,16 +3098,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06989,
-   "2026-12-17T09:13:00+00:00"
+   1.0699,
+   "2026-12-17T09:18:00+00:00"
   ],
   "USD/JPY": [
-   162.07724,
-   "2026-12-17T09:13:00+00:00"
+   162.05679,
+   "2026-12-17T09:18:00+00:00"
   ],
   "EUR/JPY": [
-   173.4048183036,
-   "2026-12-17T09:13:00+00:00"
+   173.38455962100002,
+   "2026-12-17T09:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
