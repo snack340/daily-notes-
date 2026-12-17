@@ -527,7 +527,8 @@
   "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916",
   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-  "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359"
+  "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
+  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2649,7 +2650,7 @@
  ],
  "last_heartbeat": "2026-12-17",
  "last_run": {
-  "shock": "2026-12-17T20:25:19.095210+00:00",
+  "shock": "2026-12-17T20:30:20.323705+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3268,16 +3269,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07278,
-   "2026-12-17T20:23:00+00:00"
+   1.07273,
+   "2026-12-17T20:28:00+00:00"
   ],
   "USD/JPY": [
-   161.46532,
-   "2026-12-17T20:23:00+00:00"
+   161.48414,
+   "2026-12-17T20:28:00+00:00"
   ],
   "EUR/JPY": [
-   173.2167659896,
-   "2026-12-17T20:23:00+00:00"
+   173.22888150219998,
+   "2026-12-17T20:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
