@@ -639,10 +639,18 @@
   "JPY|BOJ Policy Rate|2026-12-18T03:30:00+00:00",
   "JPY|Monetary Policy Statement|2026-12-18T03:30:00+00:00",
   "JPY|BOJ Policy Rate|2026-12-18T03:30:00+00:00|soon",
-  "JPY|Monetary Policy Statement|2026-12-18T03:30:00+00:00|soon"
+  "JPY|Monetary Policy Statement|2026-12-18T03:30:00+00:00|soon",
+  "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "JPY BOJ Press Conference",
+   "t": "2026-12-18T06:30:00+00:00",
+   "high": true,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
@@ -2719,17 +2727,17 @@
  ],
  "last_heartbeat": "2026-12-17",
  "last_run": {
-  "shock": "2026-12-18T05:25:22.141725+00:00",
+  "shock": "2026-12-18T05:30:21.047202+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-18T03:40:38.932358+00:00",
+   "2026-12-18T04:35:22.053249+00:00",
    "critical"
   ],
   [
-   "2026-12-18T04:35:22.053249+00:00",
+   "2026-12-18T05:30:21.016630+00:00",
    "critical"
   ]
  ],
@@ -3330,16 +3338,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0733,
-   "2026-12-18T05:24:00+00:00"
+   1.07321,
+   "2026-12-18T05:28:00+00:00"
   ],
   "USD/JPY": [
-   160.97072,
-   "2026-12-18T05:24:00+00:00"
+   160.97243,
+   "2026-12-18T05:28:00+00:00"
   ],
   "EUR/JPY": [
-   172.769873776,
-   "2026-12-18T05:24:00+00:00"
+   172.7572216003,
+   "2026-12-18T05:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
