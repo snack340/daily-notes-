@@ -642,10 +642,18 @@
   "JPY|BOJ Policy Rate|2026-12-18T03:30:00+00:00|soon",
   "JPY|Monetary Policy Statement|2026-12-18T03:30:00+00:00|soon",
   "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00",
-  "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00|soon"
+  "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00|soon",
+  "EUR|EU Economic Summit|2026-12-18T11:15:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "EUR EU Economic Summit",
+   "t": "2026-12-18T11:15:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "Investing.com: USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
@@ -2751,18 +2759,14 @@
  ],
  "last_heartbeat": "2026-12-18",
  "last_run": {
-  "shock": "2026-12-18T10:40:23.661249+00:00",
+  "shock": "2026-12-18T10:45:27.200821+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-18T06:40:35.291305+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-18T07:35:18.053004+00:00",
-   "critical"
+   "2026-12-18T10:45:26.977279+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -2820,7 +2824,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-18T10:30:23.703785+00:00",
+  "at": "2026-12-18T10:45:26.961557+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -3362,16 +3366,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07195,
-   "2026-12-18T10:39:00+00:00"
+   1.07196,
+   "2026-12-18T10:44:00+00:00"
   ],
   "USD/JPY": [
-   161.4897,
-   "2026-12-18T10:39:00+00:00"
+   161.495,
+   "2026-12-18T10:44:00+00:00"
   ],
   "EUR/JPY": [
-   173.10888391499998,
-   "2026-12-18T10:39:00+00:00"
+   173.1161802,
+   "2026-12-18T10:44:00+00:00"
   ]
  },
  "tg_offset": 585038439,
