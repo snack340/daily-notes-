@@ -536,7 +536,8 @@
   "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
   "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
   "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+  "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2779,7 +2780,7 @@
  ],
  "last_heartbeat": "2026-12-18",
  "last_run": {
-  "shock": "2026-12-18T14:00:33.382522+00:00",
+  "shock": "2026-12-18T14:05:23.102380+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3386,16 +3387,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06923,
-   "2026-12-18T13:59:00+00:00"
+   1.0691,
+   "2026-12-18T14:04:00+00:00"
   ],
   "USD/JPY": [
-   161.65294,
-   "2026-12-18T13:59:00+00:00"
+   161.67617,
+   "2026-12-18T14:04:00+00:00"
   ],
   "EUR/JPY": [
-   172.84417303619998,
-   "2026-12-18T13:59:00+00:00"
+   172.847993347,
+   "2026-12-18T14:04:00+00:00"
   ]
  },
  "tg_offset": 585038439,
