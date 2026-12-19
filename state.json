@@ -2904,7 +2904,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-19T17:50:21.811124+00:00",
+  "at": "2026-12-19T18:05:23.800459+00:00",
   "raw": [
    {
     "title": "Tankan Manufacturing Index",
@@ -3442,7 +3442,7 @@
   "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
-  "commands": 0
+  "commands": 1
  },
  "px": {
   "EUR/USD": [
