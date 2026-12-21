@@ -552,7 +552,8 @@
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
   "https://investinglive.com/forex/emerging-markets-disappointed-investors-in-2026-could-these-countries-outperform-in-2027/",
-  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+  "https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2857,7 +2858,7 @@
  ],
  "last_heartbeat": "2026-12-21",
  "last_run": {
-  "shock": "2026-12-21T20:05:32.000925+00:00",
+  "shock": "2026-12-21T20:10:20.785985+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3169,16 +3170,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07012,
-   "2026-12-21T20:03:00+00:00"
+   1.06991,
+   "2026-12-21T20:08:00+00:00"
   ],
   "USD/JPY": [
-   161.66179,
-   "2026-12-21T20:03:00+00:00"
+   161.68576,
+   "2026-12-21T20:08:00+00:00"
   ],
   "EUR/JPY": [
-   172.9975147148,
-   "2026-12-21T20:03:00+00:00"
+   172.98921148159997,
+   "2026-12-21T20:08:00+00:00"
   ]
  },
  "tg_offset": 585038439,
