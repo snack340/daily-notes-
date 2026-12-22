@@ -558,7 +558,8 @@
   "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
   "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
-  "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx"
+  "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+  "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2863,7 +2864,7 @@
  ],
  "last_heartbeat": "2026-12-22",
  "last_run": {
-  "shock": "2026-12-22T09:10:23.535777+00:00",
+  "shock": "2026-12-22T09:15:21.445879+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3175,16 +3176,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07142,
-   "2026-12-22T09:07:00+00:00"
+   1.07133,
+   "2026-12-22T09:14:00+00:00"
   ],
   "USD/JPY": [
-   161.43451,
-   "2026-12-22T09:07:00+00:00"
+   161.47899,
+   "2026-12-22T09:14:00+00:00"
   ],
   "EUR/JPY": [
-   172.9641627042,
-   "2026-12-22T09:07:00+00:00"
+   172.9972863567,
+   "2026-12-22T09:14:00+00:00"
   ]
  },
  "tg_offset": 585038439,
