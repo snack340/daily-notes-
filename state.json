@@ -555,7 +555,8 @@
   "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
   "https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757",
   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-  "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm"
+  "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+  "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2860,7 +2861,7 @@
  ],
  "last_heartbeat": "2026-12-21",
  "last_run": {
-  "shock": "2026-12-22T01:30:22.243220+00:00",
+  "shock": "2026-12-22T01:35:19.722930+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3172,16 +3173,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06927,
-   "2026-12-22T01:29:00+00:00"
+   1.06944,
+   "2026-12-22T01:33:00+00:00"
   ],
   "USD/JPY": [
-   161.72032,
-   "2026-12-22T01:29:00+00:00"
+   161.71605,
+   "2026-12-22T01:33:00+00:00"
   ],
   "EUR/JPY": [
-   172.9226865664,
-   "2026-12-22T01:29:00+00:00"
+   172.945612512,
+   "2026-12-22T01:33:00+00:00"
   ]
  },
  "tg_offset": 585038439,
