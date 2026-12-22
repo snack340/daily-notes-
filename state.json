@@ -563,7 +563,9 @@
   "https://www.investing.com/news/forex-news/bank-of-america-flags-a-potential-rebound-in-the-eurusd-93CH-5099768",
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843",
   "https://www.investing.com/news/forex-news/canadian-dollar-steadies-after-threeday-rally-as-oil-us-rate-outlook-weigh-5100628",
-  "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284"
+  "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284",
+  "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+  "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2896,7 +2898,7 @@
  ],
  "last_heartbeat": "2026-12-22",
  "last_run": {
-  "shock": "2026-12-22T23:45:19.321341+00:00",
+  "shock": "2026-12-22T23:50:25.041977+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3220,16 +3222,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07037,
-   "2026-12-22T23:43:00+00:00"
+   1.07015,
+   "2026-12-22T23:49:00+00:00"
   ],
   "USD/JPY": [
-   161.62844,
-   "2026-12-22T23:43:00+00:00"
+   161.63375,
+   "2026-12-22T23:49:00+00:00"
   ],
   "EUR/JPY": [
-   173.0022333228,
-   "2026-12-22T23:43:00+00:00"
+   172.97235756249998,
+   "2026-12-22T23:49:00+00:00"
   ]
  },
  "tg_offset": 585038439,
