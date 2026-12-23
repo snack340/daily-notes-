@@ -569,7 +569,8 @@
   "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
   "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
   "https://investinglive.com/forex/dollar-looks-more-than-4-too-expensive-against-the-euro-and-pound-mufg-model-shows/",
-  "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948"
+  "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+  "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -2902,7 +2903,7 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-23T07:05:24.013245+00:00",
+  "shock": "2026-12-23T07:10:24.979215+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -2968,7 +2969,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-23T06:50:27.970953+00:00",
+  "at": "2026-12-23T07:10:24.963099+00:00",
   "raw": [
    {
     "title": "German Buba Monthly Report",
@@ -3222,16 +3223,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06824,
-   "2026-12-23T07:03:00+00:00"
+   1.06854,
+   "2026-12-23T07:09:00+00:00"
   ],
   "USD/JPY": [
-   161.64578,
-   "2026-12-23T07:03:00+00:00"
+   161.64311,
+   "2026-12-23T07:09:00+00:00"
   ],
   "EUR/JPY": [
-   172.6764880272,
-   "2026-12-23T07:03:00+00:00"
+   172.72212875940002,
+   "2026-12-23T07:09:00+00:00"
   ]
  },
  "tg_offset": 585038439,
