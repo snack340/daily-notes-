@@ -681,10 +681,32 @@
   "EUR|EU Economic Summit|2026-12-18T11:15:00+00:00",
   "USD|Revised UoM Consumer Sentiment|2026-12-18T15:00:00+00:00",
   "USD|Revised UoM Inflation Expectations|2026-12-18T15:00:00+00:00",
-  "USD|CB Consumer Confidence|2026-12-22T15:00:00+00:00"
+  "USD|CB Consumer Confidence|2026-12-22T15:00:00+00:00",
+  "USD|Core PCE Price Index m/m|2026-12-23T13:30:00+00:00",
+  "USD|Final GDP q/q|2026-12-23T13:30:00+00:00",
+  "USD|Final GDP Price Index q/q|2026-12-23T13:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD Core PCE Price Index m/m",
+   "t": "2026-12-23T13:30:00+00:00",
+   "high": true,
+   "fc": "0.2%"
+  },
+  {
+   "title": "USD Final GDP q/q",
+   "t": "2026-12-23T13:30:00+00:00",
+   "high": true,
+   "fc": "4.3%"
+  },
+  {
+   "title": "USD Final GDP Price Index q/q",
+   "t": "2026-12-23T13:30:00+00:00",
+   "high": false,
+   "fc": "1.9%"
+  }
+ ],
  "recent": [
   "ECB: Philip R. Lane: The euro yield curve: 2026 versus 2019",
   "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
@@ -2904,13 +2926,13 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-23T12:25:38.820094+00:00",
+  "shock": "2026-12-23T12:30:23.643662+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-23T06:00:24.972683+00:00",
+   "2026-12-23T12:30:23.612226+00:00",
    "critical"
   ]
  ],
@@ -3224,16 +3246,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06766,
-   "2026-12-23T12:24:00+00:00"
+   1.06749,
+   "2026-12-23T12:29:00+00:00"
   ],
   "USD/JPY": [
-   161.77164,
-   "2026-12-23T12:24:00+00:00"
+   161.76847,
+   "2026-12-23T12:29:00+00:00"
   ],
   "EUR/JPY": [
-   172.7171091624,
-   "2026-12-23T12:24:00+00:00"
+   172.6862240403,
+   "2026-12-23T12:29:00+00:00"
   ]
  },
  "tg_offset": 585038439,
