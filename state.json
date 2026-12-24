@@ -694,10 +694,18 @@
   "USD|Final GDP q/q|2026-12-23T13:30:00+00:00|soon",
   "USD|Final GDP Price Index q/q|2026-12-23T13:30:00+00:00|soon",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00",
-  "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00|soon"
+  "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00|soon",
+  "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "JPY BOJ Gov Ueda Speaks",
+   "t": "2026-12-24T04:35:00+00:00",
+   "high": true,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
   "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
@@ -3029,7 +3037,7 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-24T03:50:29.886102+00:00",
+  "shock": "2026-12-24T03:55:25.912778+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3037,6 +3045,10 @@
   [
    "2026-12-24T03:50:30.971964+00:00",
    "normal"
+  ],
+  [
+   "2026-12-24T03:55:25.795856+00:00",
+   "critical"
   ]
  ],
  "titles": [
@@ -3096,7 +3108,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-24T03:40:21.780200+00:00",
+  "at": "2026-12-24T03:55:25.775416+00:00",
   "raw": [
    {
     "title": "German Buba Monthly Report",
@@ -3269,7 +3281,7 @@
    {
     "title": "BOJ Gov Ueda Speaks",
     "country": "JPY",
-    "date": "2026-12-23T20:05:00-05:00",
+    "date": "2026-12-23T23:35:00-05:00",
     "impact": "High",
     "forecast": "",
     "previous": ""
@@ -3350,16 +3362,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06873,
-   "2026-12-24T03:49:00+00:00"
+   1.06856,
+   "2026-12-24T03:53:00+00:00"
   ],
   "USD/JPY": [
-   161.7578,
-   "2026-12-24T03:49:00+00:00"
+   161.78306,
+   "2026-12-24T03:53:00+00:00"
   ],
   "EUR/JPY": [
-   172.875413594,
-   "2026-12-24T03:49:00+00:00"
+   172.8749065936,
+   "2026-12-24T03:53:00+00:00"
   ]
  },
  "tg_offset": 585038439,
