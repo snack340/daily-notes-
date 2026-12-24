@@ -701,15 +701,7 @@
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00|soon"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "JPY BOJ Gov Ueda Speaks",
-   "t": "2026-12-24T04:35:00+00:00",
-   "high": true,
-   "fc": "n/a",
-   "quick": true
-  }
- ],
+ "pending": [],
  "recent": [
   "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
   "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
@@ -2097,6 +2089,33 @@
      }
     },
     "fc": "n/a"
+   },
+   {
+    "date": "2026-12-24 04:35",
+    "pairs": {
+     "EUR/USD": {
+      "m5": -2.6,
+      "m30": -2.6,
+      "m60": -2.5,
+      "peak": -5.5,
+      "px": 1.06857
+     },
+     "USD/JPY": {
+      "m5": 0.5,
+      "m30": 7.0,
+      "m60": 9.9,
+      "peak": 10.5,
+      "px": 161.86933
+     },
+     "EUR/JPY": {
+      "m5": -3.6,
+      "m30": 3.3,
+      "m60": 6.6,
+      "peak": 9.1,
+      "px": 172.96871
+     }
+    },
+    "fc": "n/a"
    }
   ],
   "EUR German Prelim CPI m/m": [
@@ -3041,25 +3060,17 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-24T05:35:29.952097+00:00",
+  "shock": "2026-12-24T05:40:19.557969+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-24T03:50:30.971964+00:00",
-   "normal"
-  ],
-  [
-   "2026-12-24T03:55:25.795856+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-24T04:25:22.161661+00:00",
-   "critical"
-  ],
-  [
    "2026-12-24T04:45:29.250935+00:00",
+   "critical"
+  ],
+  [
+   "2026-12-24T05:40:19.521711+00:00",
    "critical"
   ]
  ],
@@ -3374,16 +3385,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06875,
-   "2026-12-24T05:33:00+00:00"
+   1.06877,
+   "2026-12-24T05:38:00+00:00"
   ],
   "USD/JPY": [
-   161.85909,
-   "2026-12-24T05:33:00+00:00"
+   161.83889,
+   "2026-12-24T05:38:00+00:00"
   ],
   "EUR/JPY": [
-   172.98690243750002,
-   "2026-12-24T05:33:00+00:00"
+   172.96855046529998,
+   "2026-12-24T05:38:00+00:00"
   ]
  },
  "tg_offset": 585038439,
