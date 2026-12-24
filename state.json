@@ -580,7 +580,8 @@
   "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
   "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
   "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3062,7 +3063,7 @@
  ],
  "last_heartbeat": "2026-12-24",
  "last_run": {
-  "shock": "2026-12-24T07:50:22.635189+00:00",
+  "shock": "2026-12-24T07:55:23.854471+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3130,7 +3131,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-24T07:40:21.557653+00:00",
+  "at": "2026-12-24T07:55:23.846825+00:00",
   "raw": [
    {
     "title": "German Buba Monthly Report",
@@ -3384,16 +3385,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06859,
-   "2026-12-24T07:49:00+00:00"
+   1.0686,
+   "2026-12-24T07:54:00+00:00"
   ],
   "USD/JPY": [
-   161.91121,
-   "2026-12-24T07:49:00+00:00"
+   161.92139,
+   "2026-12-24T07:54:00+00:00"
   ],
   "EUR/JPY": [
-   173.0166998939,
-   "2026-12-24T07:49:00+00:00"
+   173.029197354,
+   "2026-12-24T07:54:00+00:00"
   ]
  },
  "tg_offset": 585038439,
