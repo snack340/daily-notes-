@@ -577,7 +577,8 @@
   "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
   "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
   "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-  "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+  "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+  "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3040,7 +3041,7 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-24T05:05:22.800811+00:00",
+  "shock": "2026-12-24T05:10:20.809971+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3373,16 +3374,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06857,
-   "2026-12-24T05:04:00+00:00"
+   1.06842,
+   "2026-12-24T05:09:00+00:00"
   ],
   "USD/JPY": [
-   161.83787,
-   "2026-12-24T05:04:00+00:00"
+   161.82841,
+   "2026-12-24T05:09:00+00:00"
   ],
   "EUR/JPY": [
-   172.93509274590002,
-   "2026-12-24T05:04:00+00:00"
+   172.90070981219998,
+   "2026-12-24T05:09:00+00:00"
   ]
  },
  "tg_offset": 585038439,
