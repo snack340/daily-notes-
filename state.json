@@ -576,7 +576,8 @@
   "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
   "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
   "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-  "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+  "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+  "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3037,7 +3038,7 @@
  ],
  "last_heartbeat": "2026-12-23",
  "last_run": {
-  "shock": "2026-12-24T04:15:21.079994+00:00",
+  "shock": "2026-12-24T04:20:22.737201+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3362,16 +3363,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06871,
-   "2026-12-24T04:13:00+00:00"
+   1.06875,
+   "2026-12-24T04:18:00+00:00"
   ],
   "USD/JPY": [
-   161.77961,
-   "2026-12-24T04:13:00+00:00"
+   161.77529,
+   "2026-12-24T04:18:00+00:00"
   ],
   "EUR/JPY": [
-   172.8954870031,
-   "2026-12-24T04:13:00+00:00"
+   172.89734118750002,
+   "2026-12-24T04:18:00+00:00"
   ]
  },
  "tg_offset": 585038439,
