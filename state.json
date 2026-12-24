@@ -578,7 +578,8 @@
   "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
   "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
   "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-  "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
+  "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+  "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -703,7 +704,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Investing.com: Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
   "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
   "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
   "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -712,7 +712,8 @@
   "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
   "Investing.com: Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
-  "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)"
+  "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+  "BoJ: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -3060,18 +3061,14 @@
  ],
  "last_heartbeat": "2026-12-24",
  "last_run": {
-  "shock": "2026-12-24T06:55:21.472759+00:00",
+  "shock": "2026-12-24T07:00:24.641572+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-24T05:40:19.521711+00:00",
-   "critical"
-  ],
-  [
-   "2026-12-24T06:00:25.492982+00:00",
-   "critical"
+   "2026-12-24T07:00:25.589794+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -3127,7 +3124,8 @@
   "can ai predict the next yen intervention 3 reasons the robot can t name the day",
   "loonie slips hovers near march 2025 lows amid surge in u s dollar",
   "philip r lane the december 2026 monetary policy decision",
-  "speech by governor ueda at the meeting of councillors of keidanren ai and japan s economy"
+  "speech by governor ueda at the meeting of councillors of keidanren ai and japan s economy",
+  "minutes of the twenty fifth round of the bond market group meetings december 7 8 2026"
  ],
  "held": 0,
  "cal": {
@@ -3385,16 +3383,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06856,
-   "2026-12-24T06:54:00+00:00"
+   1.06866,
+   "2026-12-24T06:59:00+00:00"
   ],
   "USD/JPY": [
-   161.88227,
-   "2026-12-24T06:54:00+00:00"
+   161.8719,
+   "2026-12-24T06:59:00+00:00"
   ],
   "EUR/JPY": [
-   172.9809184312,
-   "2026-12-24T06:54:00+00:00"
+   172.986024654,
+   "2026-12-24T06:59:00+00:00"
   ]
  },
  "tg_offset": 585038439,
