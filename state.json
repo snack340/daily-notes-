@@ -704,10 +704,18 @@
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00|soon",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00",
-  "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00|soon"
+  "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00|soon",
+  "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "JPY Tokyo Core CPI y/y",
+   "t": "2026-12-24T23:30:00+00:00",
+   "high": false,
+   "fc": "3.2%"
+  }
+ ],
  "recent": [
   "BoJ: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
   "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
@@ -3066,13 +3074,13 @@
  ],
  "last_heartbeat": "2026-12-24",
  "last_run": {
-  "shock": "2026-12-24T22:55:23.899024+00:00",
+  "shock": "2026-12-24T23:00:22.158511+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-24T07:00:25.589794+00:00",
+   "2026-12-24T23:00:21.929582+00:00",
    "normal"
   ]
  ],
@@ -3134,7 +3142,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-24T22:45:19.578376+00:00",
+  "at": "2026-12-24T23:00:21.909465+00:00",
   "raw": [
    {
     "title": "German Buba Monthly Report",
@@ -3388,16 +3396,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07055,
-   "2026-12-24T22:54:00+00:00"
+   1.07048,
+   "2026-12-24T22:58:00+00:00"
   ],
   "USD/JPY": [
-   161.94961,
-   "2026-12-24T22:54:00+00:00"
+   161.9823,
+   "2026-12-24T22:58:00+00:00"
   ],
   "EUR/JPY": [
-   173.3751549855,
-   "2026-12-24T22:54:00+00:00"
+   173.39881250400003,
+   "2026-12-24T22:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
