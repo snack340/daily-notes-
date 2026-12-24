@@ -582,7 +582,8 @@
   "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
   "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
   "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-  "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+  "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
+  "https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3064,7 +3065,7 @@
  ],
  "last_heartbeat": "2026-12-24",
  "last_run": {
-  "shock": "2026-12-24T13:45:19.112571+00:00",
+  "shock": "2026-12-24T13:50:21.792839+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3386,16 +3387,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06973,
-   "2026-12-24T13:43:00+00:00"
+   1.06996,
+   "2026-12-24T13:49:00+00:00"
   ],
   "USD/JPY": [
-   161.96285,
-   "2026-12-24T13:43:00+00:00"
+   161.96198,
+   "2026-12-24T13:49:00+00:00"
   ],
   "EUR/JPY": [
-   173.25651953050001,
-   "2026-12-24T13:43:00+00:00"
+   173.2928401208,
+   "2026-12-24T13:49:00+00:00"
   ]
  },
  "tg_offset": 585038439,
