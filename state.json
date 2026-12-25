@@ -586,7 +586,8 @@
   "https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862",
   "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
   "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
-  "https://www.boj.or.jp/en/paym/bond/ryudo.pdf"
+  "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3096,7 +3097,7 @@
  ],
  "last_heartbeat": "2026-12-25",
  "last_run": {
-  "shock": "2026-12-25T07:55:21.805906+00:00",
+  "shock": "2026-12-25T08:00:24.370790+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3419,16 +3420,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.07044,
-   "2026-12-25T07:53:00+00:00"
+   1.07088,
+   "2026-12-25T07:58:00+00:00"
   ],
   "USD/JPY": [
-   161.87982,
-   "2026-12-25T07:53:00+00:00"
+   161.90145,
+   "2026-12-25T07:58:00+00:00"
   ],
   "EUR/JPY": [
-   173.2826345208,
-   "2026-12-25T07:53:00+00:00"
+   173.377024776,
+   "2026-12-25T07:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
