@@ -3169,7 +3169,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-26T16:45:23.759903+00:00",
+  "at": "2026-12-26T17:00:24.833186+00:00",
   "raw": [
    {
     "title": "German Buba Monthly Report",
@@ -3419,7 +3419,7 @@
   "shock": 0,
   "headlines": 0,
   "heartbeat": 0,
-  "commands": 0
+  "commands": 1
  },
  "px": {
   "EUR/USD": [
