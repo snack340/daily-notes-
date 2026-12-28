@@ -592,7 +592,8 @@
   "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
   "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
   "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-  "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+  "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+  "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3102,7 +3103,7 @@
  ],
  "last_heartbeat": "2026-12-27",
  "last_run": {
-  "shock": "2026-12-28T02:20:21.514724+00:00",
+  "shock": "2026-12-28T02:25:20.487433+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3369,16 +3370,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06894,
-   "2026-12-28T02:19:00+00:00"
+   1.06903,
+   "2026-12-28T02:24:00+00:00"
   ],
   "USD/JPY": [
-   162.12442,
-   "2026-12-28T02:19:00+00:00"
+   162.05883,
+   "2026-12-28T02:24:00+00:00"
   ],
   "EUR/JPY": [
-   173.30127751479998,
-   "2026-12-28T02:19:00+00:00"
+   173.2457510349,
+   "2026-12-28T02:24:00+00:00"
   ]
  },
  "tg_offset": 585038439,
