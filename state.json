@@ -717,10 +717,18 @@
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00|soon",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00|soon",
-  "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00"
+  "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00",
+  "USD|President Trump Speaks|2026-12-28T14:30:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD President Trump Speaks",
+   "t": "2026-12-28T14:30:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
   "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -3106,14 +3114,14 @@
  ],
  "last_heartbeat": "2026-12-28",
  "last_run": {
-  "shock": "2026-12-28T13:55:24.358855+00:00",
+  "shock": "2026-12-28T14:00:24.347464+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-28T07:15:20.278844+00:00",
-   "critical"
+   "2026-12-28T14:00:24.214100+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -3175,7 +3183,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-28T13:45:21.561542+00:00",
+  "at": "2026-12-28T14:00:24.213891+00:00",
   "raw": [
    {
     "title": "BOJ Summary of Opinions",
@@ -3381,16 +3389,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0672,
-   "2026-12-28T13:53:00+00:00"
+   1.06742,
+   "2026-12-28T13:59:00+00:00"
   ],
   "USD/JPY": [
-   162.71096,
-   "2026-12-28T13:53:00+00:00"
+   162.68585,
+   "2026-12-28T13:59:00+00:00"
   ],
   "EUR/JPY": [
-   173.645136512,
-   "2026-12-28T13:53:00+00:00"
+   173.654130007,
+   "2026-12-28T13:59:00+00:00"
   ]
  },
  "tg_offset": 585038439,
