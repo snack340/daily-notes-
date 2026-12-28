@@ -596,7 +596,8 @@
   "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
   "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
   "https://investinglive.com/forex/fx-chart-of-the-day-the-euro-is-heading-for-its-worst-year-in-more-than-a-decade/",
-  "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/"
+  "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
+  "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3134,7 +3135,7 @@
  ],
  "last_heartbeat": "2026-12-28",
  "last_run": {
-  "shock": "2026-12-28T23:45:22.541516+00:00",
+  "shock": "2026-12-28T23:50:22.907857+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3409,16 +3410,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06711,
-   "2026-12-28T23:43:00+00:00"
+   1.06707,
+   "2026-12-28T23:48:00+00:00"
   ],
   "USD/JPY": [
-   162.60518,
-   "2026-12-28T23:43:00+00:00"
+   162.61721,
+   "2026-12-28T23:48:00+00:00"
   ],
   "EUR/JPY": [
-   173.5176136298,
-   "2026-12-28T23:43:00+00:00"
+   173.5239462747,
+   "2026-12-28T23:48:00+00:00"
   ]
  },
  "tg_offset": 585038439,
