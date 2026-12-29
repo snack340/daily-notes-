@@ -599,7 +599,8 @@
   "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
   "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
   "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-  "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+  "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+  "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -726,7 +727,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Investing.com: Citi sees USD/JPY intervention likely below 164 level",
   "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
   "Investing.com: Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
   "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
@@ -735,7 +735,8 @@
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
   "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
   "BoJ: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-  "BoJ: Liquidity Indicators in the JGB Markets (November)"
+  "BoJ: Liquidity Indicators in the JGB Markets (November)",
+  "Investing.com: Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -3143,8 +3144,8 @@
  },
  "sent_log": [
   [
-   "2026-12-28T14:00:24.214100+00:00",
-   "normal"
+   "2026-12-29T04:25:52.681139+00:00",
+   "critical"
   ]
  ],
  "titles": [
@@ -3202,7 +3203,8 @@
   "philip r lane the december 2026 monetary policy decision",
   "speech by governor ueda at the meeting of councillors of keidanren ai and japan s economy",
   "minutes of the twenty fifth round of the bond market group meetings december 7 8 2026",
-  "liquidity indicators in the jgb markets november"
+  "liquidity indicators in the jgb markets november",
+  "asia fx yen nears intervention threshold as cuba strikes bolster dollar demand"
  ],
  "held": 0,
  "cal": {
