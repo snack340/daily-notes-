@@ -601,7 +601,8 @@
   "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
   "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
   "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-  "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/"
+  "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
+  "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3139,7 +3140,7 @@
  ],
  "last_heartbeat": "2026-12-29",
  "last_run": {
-  "shock": "2026-12-29T09:45:19.345070+00:00",
+  "shock": "2026-12-29T09:50:23.356102+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3416,16 +3417,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06726,
-   "2026-12-29T09:43:00+00:00"
+   1.06683,
+   "2026-12-29T09:49:00+00:00"
   ],
   "USD/JPY": [
-   162.73776,
-   "2026-12-29T09:43:00+00:00"
+   162.74905,
+   "2026-12-29T09:49:00+00:00"
   ],
   "EUR/JPY": [
-   173.6835017376,
-   "2026-12-29T09:43:00+00:00"
+   173.6255690115,
+   "2026-12-29T09:49:00+00:00"
   ]
  },
  "tg_offset": 585038439,
