@@ -600,7 +600,8 @@
   "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
   "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
   "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-  "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
+  "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
+  "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -727,7 +728,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
   "Investing.com: Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
   "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
   "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
@@ -736,7 +736,8 @@
   "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
   "BoJ: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
   "BoJ: Liquidity Indicators in the JGB Markets (November)",
-  "Investing.com: Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand"
+  "Investing.com: Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
+  "investingLive: FX chart of the day: USD/JPY remains the one to watch as intervention risks linger"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -3138,13 +3139,13 @@
  ],
  "last_heartbeat": "2026-12-29",
  "last_run": {
-  "shock": "2026-12-29T09:10:24.476575+00:00",
+  "shock": "2026-12-29T09:15:21.564346+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-29T06:00:27.653161+00:00",
+   "2026-12-29T09:15:22.608151+00:00",
    "critical"
   ]
  ],
@@ -3204,7 +3205,8 @@
   "speech by governor ueda at the meeting of councillors of keidanren ai and japan s economy",
   "minutes of the twenty fifth round of the bond market group meetings december 7 8 2026",
   "liquidity indicators in the jgb markets november",
-  "asia fx yen nears intervention threshold as cuba strikes bolster dollar demand"
+  "asia fx yen nears intervention threshold as cuba strikes bolster dollar demand",
+  "fx chart of the day usd jpy remains the one to watch as intervention risks linger"
  ],
  "held": 0,
  "cal": {
@@ -3414,16 +3416,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06788,
-   "2026-12-29T09:09:00+00:00"
+   1.06781,
+   "2026-12-29T09:13:00+00:00"
   ],
   "USD/JPY": [
-   162.64614,
-   "2026-12-29T09:09:00+00:00"
+   162.68632,
+   "2026-12-29T09:13:00+00:00"
   ],
   "EUR/JPY": [
-   173.6865599832,
-   "2026-12-29T09:09:00+00:00"
+   173.71807935919998,
+   "2026-12-29T09:13:00+00:00"
   ]
  },
  "tg_offset": 585038439,
