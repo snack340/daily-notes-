@@ -731,10 +731,18 @@
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00",
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T04:35:00+00:00|soon",
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00",
-  "USD|President Trump Speaks|2026-12-28T14:30:00+00:00"
+  "USD|President Trump Speaks|2026-12-28T14:30:00+00:00",
+  "USD|FOMC Meeting Minutes|2026-12-30T19:00:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD FOMC Meeting Minutes",
+   "t": "2026-12-30T19:00:00+00:00",
+   "high": true,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
   "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
@@ -3147,13 +3155,13 @@
  ],
  "last_heartbeat": "2026-12-30",
  "last_run": {
-  "shock": "2026-12-30T17:55:22.506869+00:00",
+  "shock": "2026-12-30T18:00:30.084641+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-30T06:00:30.097471+00:00",
+   "2026-12-30T18:00:29.868252+00:00",
    "critical"
   ]
  ],
@@ -3219,7 +3227,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-30T17:40:47.446724+00:00",
+  "at": "2026-12-30T18:00:29.867909+00:00",
   "raw": [
    {
     "title": "BOJ Summary of Opinions",
@@ -3425,16 +3433,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06041,
-   "2026-12-30T17:54:00+00:00"
+   1.0603,
+   "2026-12-30T17:58:00+00:00"
   ],
   "USD/JPY": [
-   162.38122,
-   "2026-12-30T17:54:00+00:00"
+   162.40633,
+   "2026-12-30T17:58:00+00:00"
   ],
   "EUR/JPY": [
-   172.19066950020002,
-   "2026-12-30T17:54:00+00:00"
+   172.199431699,
+   "2026-12-30T17:58:00+00:00"
   ]
  },
  "tg_offset": 585038439,
