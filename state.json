@@ -609,7 +609,8 @@
   "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
   "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
   "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186"
+  "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -745,7 +746,6 @@
   }
  ],
  "recent": [
-  "investingLive: Explainer: how Japan could use a Fed facility to fund its next yen intervention",
   "investingLive: Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
   "Investing.com: Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
@@ -754,7 +754,8 @@
   "BoJ: Liquidity Indicators in the JGB Markets (November)",
   "Investing.com: Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
   "investingLive: FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
-  "Investing.com: Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
+  "Investing.com: Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+  "Fed: Minutes of the Federal Open Market Committee, December 8-9, 2026"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -3156,7 +3157,7 @@
  ],
  "last_heartbeat": "2026-12-30",
  "last_run": {
-  "shock": "2026-12-30T18:55:22.967810+00:00",
+  "shock": "2026-12-30T19:00:26.398832+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3168,6 +3169,10 @@
   [
    "2026-12-30T18:50:21.447430+00:00",
    "critical"
+  ],
+  [
+   "2026-12-30T19:00:27.422088+00:00",
+   "normal"
   ]
  ],
  "titles": [
@@ -3228,7 +3233,8 @@
   "liquidity indicators in the jgb markets november",
   "asia fx yen nears intervention threshold as cuba strikes bolster dollar demand",
   "fx chart of the day usd jpy remains the one to watch as intervention risks linger",
-  "asian fx yen nears intervention levels as dollar heads for decade best year"
+  "asian fx yen nears intervention levels as dollar heads for decade best year",
+  "minutes of the federal open market committee december 8 9 2026"
  ],
  "held": 0,
  "cal": {
@@ -3438,16 +3444,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06021,
-   "2026-12-30T18:54:00+00:00"
+   1.06036,
+   "2026-12-30T18:59:00+00:00"
   ],
   "USD/JPY": [
-   162.36046,
-   "2026-12-30T18:54:00+00:00"
+   162.35898,
+   "2026-12-30T18:59:00+00:00"
   ],
   "EUR/JPY": [
-   172.1361832966,
-   "2026-12-30T18:54:00+00:00"
+   172.1589680328,
+   "2026-12-30T18:59:00+00:00"
   ]
  },
  "tg_offset": 585038439,
