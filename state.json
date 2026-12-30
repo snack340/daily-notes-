@@ -610,7 +610,8 @@
   "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
   "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
   "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
-  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+  "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3177,7 +3178,7 @@
  ],
  "last_heartbeat": "2026-12-30",
  "last_run": {
-  "shock": "2026-12-30T21:50:30.440285+00:00",
+  "shock": "2026-12-30T21:55:22.381202+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3460,16 +3461,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.05985,
-   "2026-12-30T21:49:00+00:00"
+   1.0599,
+   "2026-12-30T21:53:00+00:00"
   ],
   "USD/JPY": [
-   162.42395,
-   "2026-12-30T21:49:00+00:00"
+   162.40631,
+   "2026-12-30T21:53:00+00:00"
   ],
   "EUR/JPY": [
-   172.1450234075,
-   "2026-12-30T21:49:00+00:00"
+   172.134447969,
+   "2026-12-30T21:53:00+00:00"
   ]
  },
  "tg_offset": 585038439,
