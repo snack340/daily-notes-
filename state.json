@@ -604,7 +604,8 @@
   "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
   "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
   "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+  "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3142,7 +3143,7 @@
  ],
  "last_heartbeat": "2026-12-29",
  "last_run": {
-  "shock": "2026-12-30T01:55:33.757372+00:00",
+  "shock": "2026-12-30T02:00:25.344223+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3213,7 +3214,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-30T01:45:20.464687+00:00",
+  "at": "2026-12-30T02:00:25.344117+00:00",
   "raw": [
    {
     "title": "BOJ Summary of Opinions",
@@ -3419,16 +3420,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06272,
-   "2026-12-30T01:54:00+00:00"
+   1.06251,
+   "2026-12-30T01:59:00+00:00"
   ],
   "USD/JPY": [
-   162.73359,
-   "2026-12-30T01:54:00+00:00"
+   162.75094,
+   "2026-12-30T01:59:00+00:00"
   ],
   "EUR/JPY": [
-   172.94024076480002,
-   "2026-12-30T01:54:00+00:00"
+   172.92450125940002,
+   "2026-12-30T01:59:00+00:00"
   ]
  },
  "tg_offset": 585038439,
