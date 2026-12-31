@@ -611,7 +611,8 @@
   "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
   "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-  "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007"
+  "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007",
+  "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3178,7 +3179,7 @@
  ],
  "last_heartbeat": "2026-12-30",
  "last_run": {
-  "shock": "2026-12-31T03:15:21.171832+00:00",
+  "shock": "2026-12-31T03:20:24.295271+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3255,7 +3256,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2026-12-31T03:00:33.664116+00:00",
+  "at": "2026-12-31T03:20:24.295164+00:00",
   "raw": [
    {
     "title": "BOJ Summary of Opinions",
@@ -3461,16 +3462,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.05983,
-   "2026-12-31T03:13:00+00:00"
+   1.05986,
+   "2026-12-31T03:19:00+00:00"
   ],
   "USD/JPY": [
-   162.3831,
-   "2026-12-31T03:13:00+00:00"
+   162.36643,
+   "2026-12-31T03:19:00+00:00"
   ],
   "EUR/JPY": [
-   172.09848087300003,
-   "2026-12-31T03:13:00+00:00"
+   172.0856844998,
+   "2026-12-31T03:19:00+00:00"
   ]
  },
  "tg_offset": 585038439,
