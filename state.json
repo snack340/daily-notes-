@@ -614,7 +614,8 @@
   "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007",
   "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-  "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
+  "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+  "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3181,7 +3182,7 @@
  ],
  "last_heartbeat": "2026-12-31",
  "last_run": {
-  "shock": "2026-12-31T10:05:23.006778+00:00",
+  "shock": "2026-12-31T10:10:36.150334+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3461,16 +3462,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.06049,
-   "2026-12-31T10:03:00+00:00"
+   1.06004,
+   "2026-12-31T10:09:00+00:00"
   ],
   "USD/JPY": [
-   162.5598,
-   "2026-12-31T10:03:00+00:00"
+   162.55353,
+   "2026-12-31T10:09:00+00:00"
   ],
   "EUR/JPY": [
-   172.393042302,
-   "2026-12-31T10:03:00+00:00"
+   172.3132439412,
+   "2026-12-31T10:09:00+00:00"
   ]
  },
  "tg_offset": 585038439,
