@@ -616,7 +616,8 @@
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
   "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
   "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
-  "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670"
+  "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670",
+  "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3183,7 +3184,7 @@
  ],
  "last_heartbeat": "2026-12-31",
  "last_run": {
-  "shock": "2026-12-31T14:25:21.270522+00:00",
+  "shock": "2026-12-31T14:30:23.401998+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3464,16 +3465,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0574,
-   "2026-12-31T14:24:00+00:00"
+   1.05733,
+   "2026-12-31T14:28:00+00:00"
   ],
   "USD/JPY": [
-   162.74124,
-   "2026-12-31T14:24:00+00:00"
+   162.74967,
+   "2026-12-31T14:28:00+00:00"
   ],
   "EUR/JPY": [
-   172.08258717599998,
-   "2026-12-31T14:24:00+00:00"
+   172.08010858110003,
+   "2026-12-31T14:28:00+00:00"
   ]
  },
  "tg_offset": 585038439,
