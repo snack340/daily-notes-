@@ -615,7 +615,8 @@
   "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
   "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
   "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543"
+  "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
+  "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -744,7 +745,6 @@
  "alerted": [],
  "pending": [],
  "recent": [
-  "Investing.com: Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
   "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
   "BoJ: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
@@ -753,7 +753,8 @@
   "investingLive: FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
   "Investing.com: Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
   "Fed: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-  "Investing.com: Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention"
+  "Investing.com: Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+  "Investing.com: Breaking down the dollar\u2019s future as the world\u2019s leading currency"
  ],
  "history": {
   "USD 30-y Bond Auction": [
@@ -3182,13 +3183,13 @@
  ],
  "last_heartbeat": "2026-12-31",
  "last_run": {
-  "shock": "2026-12-31T12:05:36.414013+00:00",
+  "shock": "2026-12-31T12:10:23.142837+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
  "sent_log": [
   [
-   "2026-12-31T08:05:21.073670+00:00",
+   "2026-12-31T12:10:24.656823+00:00",
    "critical"
   ]
  ],
@@ -3252,7 +3253,8 @@
   "fx chart of the day usd jpy remains the one to watch as intervention risks linger",
   "asian fx yen nears intervention levels as dollar heads for decade best year",
   "minutes of the federal open market committee december 8 9 2026",
-  "asian currencies mixed as dollar eyes best year since 2015 yen nears intervention"
+  "asian currencies mixed as dollar eyes best year since 2015 yen nears intervention",
+  "breaking down the dollar s future as the world s leading currency"
  ],
  "held": 0,
  "cal": {
@@ -3462,16 +3464,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.0587,
-   "2026-12-31T12:04:00+00:00"
+   1.05881,
+   "2026-12-31T12:09:00+00:00"
   ],
   "USD/JPY": [
-   162.52481,
-   "2026-12-31T12:04:00+00:00"
+   162.54827,
+   "2026-12-31T12:09:00+00:00"
   ],
   "EUR/JPY": [
-   172.065016347,
-   "2026-12-31T12:04:00+00:00"
+   172.1077337587,
+   "2026-12-31T12:09:00+00:00"
   ]
  },
  "tg_offset": 585038439,
