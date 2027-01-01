@@ -619,7 +619,8 @@
   "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670",
   "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
   "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
-  "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/"
+  "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/",
+  "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
  ],
  "reminded": [
   "USD|30-y Bond Auction|2026-11-12T18:01:00+00:00",
@@ -3186,7 +3187,7 @@
  ],
  "last_heartbeat": "2027-01-01",
  "last_run": {
-  "shock": "2027-01-01T15:10:38.970277+00:00",
+  "shock": "2027-01-01T15:15:39.488008+00:00",
   "fail_commands": "2026-11-18T21:25:32.954590+00:00",
   "fail_shock": "2026-12-10T05:30:17.637519+00:00"
  },
@@ -3467,16 +3468,16 @@
  },
  "px": {
   "EUR/USD": [
-   1.05419,
-   "2027-01-01T15:09:00+00:00"
+   1.05402,
+   "2027-01-01T15:14:00+00:00"
   ],
   "USD/JPY": [
-   162.97906,
-   "2027-01-01T15:09:00+00:00"
+   163.00231,
+   "2027-01-01T15:14:00+00:00"
   ],
   "EUR/JPY": [
-   171.8108952614,
-   "2027-01-01T15:09:00+00:00"
+   171.8076947862,
+   "2027-01-01T15:14:00+00:00"
   ]
  },
  "tg_offset": 585038439,
