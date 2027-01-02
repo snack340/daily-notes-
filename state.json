@@ -748,14 +748,7 @@
   "USD|President Trump Speaks|2027-01-02T14:00:00+00:00"
  ],
  "alerted": [],
- "pending": [
-  {
-   "title": "USD President Trump Speaks",
-   "t": "2027-01-02T14:00:00+00:00",
-   "high": false,
-   "fc": "n/a"
-  }
- ],
+ "pending": [],
  "recent": [
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
   "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
@@ -1643,6 +1636,33 @@
       "m60": -7.3,
       "peak": -10.3,
       "px": 173.45113
+     }
+    },
+    "fc": "n/a"
+   },
+   {
+    "date": "2027-01-02 14:00",
+    "pairs": {
+     "EUR/USD": {
+      "m5": -4.0,
+      "m30": -3.3,
+      "m60": -3.6,
+      "peak": -8.1,
+      "px": 1.05422
+     },
+     "USD/JPY": {
+      "m5": 5.6,
+      "m30": 3.1,
+      "m60": 2.2,
+      "peak": 6.8,
+      "px": 162.96959
+     },
+     "EUR/JPY": {
+      "m5": -0.6,
+      "m30": -2.1,
+      "m60": -3.6,
+      "peak": 13.2,
+      "px": 171.8058
      }
     },
     "fc": "n/a"
