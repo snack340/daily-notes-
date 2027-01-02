@@ -3270,7 +3270,7 @@
  ],
  "held": 0,
  "cal": {
-  "at": "2027-01-02T03:35:16.339012+00:00",
+  "at": "2027-01-02T03:50:16.827755+00:00",
   "raw": [
    {
     "title": "BOJ Summary of Opinions",
@@ -3461,6 +3461,14 @@
     "country": "USD",
     "date": "2027-01-01T08:00:00-05:00",
     "impact": "Holiday",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "President Trump Speaks",
+    "country": "USD",
+    "date": "2027-01-02T09:00:00-05:00",
+    "impact": "Medium",
     "forecast": "",
     "previous": ""
    }
