@@ -744,10 +744,18 @@
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00",
   "USD|President Trump Speaks|2026-12-28T14:30:00+00:00",
   "USD|FOMC Meeting Minutes|2026-12-30T19:00:00+00:00",
-  "USD|FOMC Meeting Minutes|2026-12-30T19:00:00+00:00|soon"
+  "USD|FOMC Meeting Minutes|2026-12-30T19:00:00+00:00|soon",
+  "USD|President Trump Speaks|2027-01-02T14:00:00+00:00"
  ],
  "alerted": [],
- "pending": [],
+ "pending": [
+  {
+   "title": "USD President Trump Speaks",
+   "t": "2027-01-02T14:00:00+00:00",
+   "high": false,
+   "fc": "n/a"
+  }
+ ],
  "recent": [
   "ECB: Philip R. Lane: The December 2026 monetary policy decision",
   "BoJ: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
@@ -3193,8 +3201,8 @@
  },
  "sent_log": [
   [
-   "2027-01-02T06:00:21.892790+00:00",
-   "critical"
+   "2027-01-02T13:30:19.897860+00:00",
+   "normal"
   ]
  ],
  "titles": [
